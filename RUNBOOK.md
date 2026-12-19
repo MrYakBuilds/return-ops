@@ -77,6 +77,12 @@ With a local Ollama-compatible server at 127.0.0.1 port 11434, append `--model L
 
 ### Optional local coordinator
 
-Append `--model SPECIALIST_MODEL --lead-model COORDINATOR_MODEL` to the same serve command. Both models must be available on the local endpoint. The lead sees only three named clear/block flags. Its JSON suggestion, the priority result and their agreement are stored in `report.coordination`. The final assignment is `report.owner`. A business exception always takes precedence. If only model objections remain, route them to finance, policy or support in that order. With three clear votes, a lead error or disagreement sends the ticket to a supervisor. Missing specialist votes bypass the lead. No path authorizes payment.
+Append `--model SPECIALIST_MODEL --lead-model COORDINATOR_MODEL` to the same serve command. Both models must be available on the local endpoint. The initial routing proposal sees only three named clear/block flags. Its JSON suggestion, the priority result and their agreement are stored in `report.coordination`. The final assignment is `report.owner`. A business exception always takes precedence. If only model objections remain, route them to finance, policy or support in that order. With three clear votes, a lead error or disagreement sends the ticket to a supervisor. Missing specialist votes bypass the lead. No path authorizes payment.
 
 Use [the offline study](study/LEAD.md) to review edits. No prompt is installed automatically. The local JSON interface and serving engine differ from the restricted one-token Colab test. Validate them separately before any pilot.
+
+### Read-only policy checks
+
+When the initial priority is human review or proof collection, the local coordinator can request one policy lookup. Only the three flags, elapsed days and match count are offered first. On a read, the server binds market, category, reason and date to the current claim. It returns at most eight applicable records with reference, effective dates, day limit and required evidence. No free-text policy bodies, attachments or customer identifiers go to the lead. A missing or invalid response, repeated lookup, excess row count, snapshot mismatch or flag triggers a policy exception. The model cannot clear an existing block.
+
+Inspect `report.coordination.inquiry` for the requested action, read count, references, model finding, independent arithmetic check and result. The field is absent when the inquiry is bypassed. Expect up to two extra local model calls. Existing business checks still run on every claim. The [offline learning study](study/INQUIRY.md) uses an independent synthetic benchmark. Its learned weights are never installed on the desk by a study run.

@@ -1,5 +1,9 @@
 # Return Ops
 
+[**主控查证与策略学习 / Evidence audit**](https://mryakbuilds.github.io/fieldnotes-ai/returns/inquiry.html) · [实验与论文](study/INQUIRY.md)
+
+主控通过查证纠正了 N07 的漏判。自改建议通过验证后，在 48 张新工单上却从 36 张分对降到 32 张。第二轮将查询策略与期限核算分开，在另外 96 张模拟工单上做对照。用同一个学习策略查 50 次，14B 复核分对 87 张，程序核算分对 96 张。页面可以调整签收天数、投票和条款数，直接运行训练后的查询策略。
+
 [**主控对照 / 4B、14B 与固定优先级**](https://mryakbuilds.github.io/fieldnotes-ai/returns/lead.html) · [实验设计和逐轮输出](study/LEAD.md)
 
 N03 和 N07 的三票完全相同，正确去向却不同。固定专业角色的输出，在 Colab T4 上用 NF4 重跑，两个主控都从旧提示的 12/16 提升到均衡示例的 15/16，追平固定优先级。均衡示例由人工设计。模型自己提出的六版指令全部回滚。查看逐单分流、24 条格式测试和模型改写原文。
@@ -57,6 +61,6 @@ flowchart LR
 
 ## Evidence and boundaries
 
-- 38 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
+- 45 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
 - Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
 - **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).

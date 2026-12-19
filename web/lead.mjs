@@ -310,6 +310,8 @@ function draw() {
     ) +
     '</p><a href="https://github.com/MrYakBuilds/return-ops/blob/main/study/LEAD.md">' +
     t('复现与数据', 'Protocol and results') +
+    ' ↗</a><a href="./inquiry.html">' +
+    t('下一步 · 主控查证', 'Next · Evidence audit') +
     ' ↗</a></footer>'
   document
     .querySelectorAll('[data-score]')

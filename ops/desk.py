@@ -7,7 +7,7 @@ import httpx
 from langgraph.graph import END, START, StateGraph
 from pydantic import Field
 
-from .coordinator import coordinate, local_lead
+from .coordinator import audit_terms, coordinate, local_lead
 from .ledger import Claim, Conflict, Input, Order, balance, event, load, tx
 from .policy import Query
 
@@ -169,6 +169,28 @@ def build_graph(book, advisor=None):
         if lead:
             verdict = coordinate(dict(zip(("finance", "terms", "proof"), votes)), lead)
             plan["coordination"] = verdict
+            investigate = getattr(lead, "investigate", None)
+            if investigate and verdict["priority"] in ("A", "D"):
+                fields = {"ref", "start", "end", "days", "requires"}
+                snapshot = sorted(
+                    ({k: r[k] for k in fields} for r in s["policy"]["citations"]),
+                    key=lambda r: r["ref"],
+                )
+
+                def read_terms():
+                    _, rows = book.lookup(query_for(s["order"], s["claim"]))
+                    return [
+                        r.model_dump(mode="json", include=fields)
+                        for r in sorted(rows, key=lambda r: r.ref)
+                    ]
+
+                trace = audit_terms(
+                    investigate, verdict["votes"], p["age"], len(snapshot), read_terms, snapshot
+                )
+                verdict["inquiry"] = trace
+                if trace["result"] not in ("skipped", "clear"):
+                    issues.append("lead_terms_review")
+                    plan["queue"] = "exceptions"
             if verdict["result"] != "agree" and not issues:
                 issues.append("lead_review")
                 plan["queue"] = "exceptions"
@@ -184,6 +206,7 @@ def build_graph(book, advisor=None):
                     ("policy_conflict", "policy"),
                     ("policy_missing", "policy"),
                     ("outside_window", "policy"),
+                    ("lead_terms_review", "policy"),
                     ("missing_proof", "support"),
                 ]
                 if code in reason

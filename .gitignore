@@ -18,3 +18,5 @@ users*.json
 /repair.json
 /team-run.json
 /coordinator.json
+/inquiry.json
+/transfer.json
