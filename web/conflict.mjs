@@ -340,7 +340,7 @@ function draw() {
     (page === 0 ? example() : page === 1 ? retention() : experiments()) +
     '<footer><a href="https://github.com/MrYakBuilds/return-ops/blob/main/study/CONFLICT.md">' +
     t('论文与代码', 'Study') +
-    ' ↗</a><a href="https://data.iana.org/time-zones/tzdb/NEWS">IANA ↗</a><a href="./conflict.json">144 · JSON</a><a href="./recheck.json">120 · JSON</a></footer>'
+    ' ↗</a><a href="https://data.iana.org/time-zones/tzdb/NEWS">IANA ↗</a><a href="./conflict.json">144 · JSON</a><a href="./recheck.json">120 · JSON</a><a href="./meta.html">Metacognition ↗</a></footer>'
 }
 $('#lab').onclick = (e) => {
   const b = e.target.closest('button')

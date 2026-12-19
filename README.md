@@ -1,5 +1,9 @@
 # Return Ops
 
+[**Agent 元认知 / When should an agent ask for help?**](https://mryakbuilds.github.io/fieldnotes-ai/returns/meta.html) · [论文、方法与复现](study/META.md)
+
+用两批共 1,280 条 Amazon ESCI 公开记录检验商品匹配。第二轮测试里，Qwen3-4B 自评至少 90% 的 171 条初判中有 52 条错。默认价格下，主控对 320 条中的 64 条暂缓处理，其余 256 条错 47 条。去掉自评后，同样回答 256 条，少查 67 次，多错 1 条。把暂缓代价从 1 调到 2，观察它为什么改请专家复核 34 条。
+
 [**选择性遗忘与知识冲突 / Selective forgetting**](https://mryakbuilds.github.io/fieldnotes-ai/returns/conflict.html) · [数据、代码和论文](study/CONFLICT.md)
 
 两条记忆都指向下午三点，指定版本却是两点。我用 10 个 IANA 历史版本和 18 个时区核对了 197,280 个正午换算结果。在 120 个新测试项上，Qwen3-4B 精简提示查档 90 次，交换记忆顺序后查档 110 次。页面可以切换保留策略、断开档案和交换卡片。规则来自公开历史版本，问题是按版本差异构造的测试。
@@ -69,6 +73,6 @@ flowchart LR
 
 ## Evidence and boundaries
 
-- 56 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
+- 63 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
 - Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
 - **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).

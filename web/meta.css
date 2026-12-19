@@ -1,0 +1,180 @@
+.panel {
+  background: #103b39;
+  color: #effcf7;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  border-radius: 20px;
+  padding: 26px;
+}
+.panel h2 {
+  margin: 0;
+  color: #fff;
+}
+.panel p,
+.panel small {
+  color: #c6dfd9;
+}
+.panel label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.panel select {
+  font: inherit;
+  font-weight: bold;
+  width: 100px;
+  color: #143b39;
+  background: #f3faf5;
+}
+.controls {
+  display: grid;
+  gap: 9px;
+}
+#result {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.15;
+  margin: 12px 0;
+}
+#result small {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+#mix {
+  display: flex;
+  height: 12px;
+  border-radius: 9px;
+  overflow: hidden;
+  margin: 18px 0 12px;
+}
+#mix span {
+  background: var(--tone);
+}
+.a0 {
+  --tone: #7aead0;
+}
+.a1 {
+  --tone: #ffca77;
+}
+.a2 {
+  --tone: #9ab8ff;
+}
+.a3 {
+  --tone: #e6b0cc;
+}
+.keys {
+  display: flex;
+  gap: 6px 14px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.keys span:before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: var(--tone);
+  margin-right: 5px;
+  border-radius: 50%;
+}
+#lab .active {
+  background: #e0f4ed;
+  color: #094d41;
+  font-weight: 700;
+}
+#lab td,
+#lab th {
+  padding: 10px 12px;
+  font-variant-numeric: tabular-nums;
+}
+.runs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+.runs div {
+  background: #f5f7f7;
+  padding: 12px;
+  border-radius: 12px;
+  display: grid;
+  gap: 3px;
+}
+.runs .chosen {
+  box-shadow: 0 0 0 2px var(--green) inset;
+  background: #eaf9f4;
+}
+.runs small {
+  color: var(--muted);
+}
+.bad {
+  color: var(--red);
+}
+.good {
+  color: var(--green);
+}
+#case {
+  max-width: 100%;
+}
+.actions button {
+  font-size: 14px;
+}
+#lab .intro p {
+  max-width: 780px;
+}
+#lab footer {
+  flex-wrap: wrap;
+}
+@media (max-width: 750px) {
+  .panel {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 18px;
+  }
+  .runs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #lab td,
+  #lab th {
+    padding: 9px 7px;
+  }
+  .table {
+    max-width: 100%;
+  }
+  #lab .intro h1 {
+    word-break: normal;
+  }
+  header a:not(.brand) {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    font-size: 16px;
+  }
+  header {
+    gap: 6px;
+  }
+  .runs div {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
+#reset {
+  color: #113e37;
+  background: #bcf0db;
+  font-weight: bold;
+}
+#reset:hover {
+  background: white;
+}
+details {
+  margin: 18px 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--green);
+}

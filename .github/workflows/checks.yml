@@ -25,3 +25,4 @@ jobs:
       - run: node --check web/inquiry.mjs
       - run: node --check web/memory.mjs
       - run: node --check web/conflict.mjs
+      - run: node --check web/meta.mjs

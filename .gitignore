@@ -25,3 +25,7 @@ users*.json
 /conflict.json
 /recheck.json
 /retention.json
+/meta.json
+/examples-local.json
+/shopping_queries_dataset_*.parquet
+/pilot.json
