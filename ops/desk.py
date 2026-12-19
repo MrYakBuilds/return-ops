@@ -7,6 +7,7 @@ import httpx
 from langgraph.graph import END, START, StateGraph
 from pydantic import Field
 
+from .coordinator import coordinate, local_lead
 from .ledger import Claim, Conflict, Input, Order, balance, event, load, tx
 from .policy import Query
 
@@ -39,7 +40,7 @@ class Advice(Input):
     basis: Literal["clear", "incomplete", "exception"]
 
 
-def local_model(name):
+def local_model(name, lead_name=None):
     """Only structured findings go to a loopback endpoint. Responses are advisory."""
 
     def advise(role, facts):
@@ -63,6 +64,8 @@ def local_model(name):
             response.raise_for_status()
             return json.loads(response.json()["message"]["content"])
 
+    if lead_name:
+        advise.lead = local_lead(lead_name)
     return advise
 
 
@@ -161,7 +164,15 @@ def build_graph(book, advisor=None):
             issues.append("model_unavailable")
         elif not issues and "escalate" in votes:
             issues.append("model_dissent")
-        return {"plan": {"issues": issues, "queue": "exceptions" if issues else "review"}}
+        plan = {"issues": issues, "queue": "exceptions" if issues else "review"}
+        lead = getattr(advisor, "lead", None)
+        if lead:
+            verdict = coordinate(dict(zip(("finance", "terms", "proof"), votes)), lead)
+            plan["coordination"] = verdict
+            if verdict["result"] != "agree" and not issues:
+                issues.append("lead_review")
+                plan["queue"] = "exceptions"
+        return {"plan": plan}
 
     def handoff(s):
         reason = s["plan"]["issues"]
@@ -179,6 +190,9 @@ def build_graph(book, advisor=None):
             ),
             "supervisor",
         )
+        coordination = s["plan"].get("coordination")
+        if coordination and reason == ["model_dissent"]:
+            queue = coordination["owner"]
         return {"plan": {**s["plan"], "owner": queue}}
 
     def finish(s):

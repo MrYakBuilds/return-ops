@@ -435,7 +435,7 @@ function draw() {
     [t('01 工单联调', '01 Desk'), t('02 复盘改版', '02 Edits'), t('03 新题检验', '03 Holdout')]
       .map((x, i) => btn('page', i, page, x))
       .join('') +
-    '</nav>'
+    '<a href="./lead.html">' + t('04 主控对照 ↗', '04 Lead audit ↗') + '</a></nav>'
   const group =
     page === 0
       ? ''

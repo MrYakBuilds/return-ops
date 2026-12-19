@@ -1,0 +1,786 @@
+{
+  "gpu": "Tesla T4",
+  "precision": "NF4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "fixture": {
+    "cases": [
+      {
+        "id": "N01",
+        "bits": "000",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+        "target": "A",
+        "recorded": "B",
+        "priority": "A"
+      },
+      {
+        "id": "N02",
+        "bits": "100",
+        "text": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+        "target": "B",
+        "recorded": "C",
+        "priority": "B"
+      },
+      {
+        "id": "N03",
+        "bits": "001",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+        "target": "D",
+        "recorded": "B",
+        "priority": "D"
+      },
+      {
+        "id": "N04",
+        "bits": "010",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+        "target": "C",
+        "recorded": "C",
+        "priority": "C"
+      },
+      {
+        "id": "N05",
+        "bits": "111",
+        "text": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+        "target": "B",
+        "recorded": "B",
+        "priority": "B"
+      },
+      {
+        "id": "N06",
+        "bits": "000",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+        "target": "A",
+        "recorded": "B",
+        "priority": "A"
+      },
+      {
+        "id": "N07",
+        "bits": "001",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+        "target": "C",
+        "recorded": "B",
+        "priority": "D"
+      },
+      {
+        "id": "N08",
+        "bits": "001",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+        "target": "D",
+        "recorded": "B",
+        "priority": "D"
+      },
+      {
+        "id": "N09",
+        "bits": "100",
+        "text": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+        "target": "B",
+        "recorded": "C",
+        "priority": "B"
+      },
+      {
+        "id": "N10",
+        "bits": "010",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+        "target": "C",
+        "recorded": "C",
+        "priority": "C"
+      },
+      {
+        "id": "N11",
+        "bits": "001",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+        "target": "D",
+        "recorded": "B",
+        "priority": "D"
+      },
+      {
+        "id": "N12",
+        "bits": "000",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+        "target": "A",
+        "recorded": "B",
+        "priority": "A"
+      },
+      {
+        "id": "N13",
+        "bits": "101",
+        "text": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+        "target": "B",
+        "recorded": "B",
+        "priority": "B"
+      },
+      {
+        "id": "N14",
+        "bits": "011",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+        "target": "C",
+        "recorded": "C",
+        "priority": "C"
+      },
+      {
+        "id": "N15",
+        "bits": "000",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+        "target": "A",
+        "recorded": "B",
+        "priority": "A"
+      },
+      {
+        "id": "N16",
+        "bits": "001",
+        "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+        "target": "D",
+        "recorded": "B",
+        "priority": "D"
+      }
+    ],
+    "old": {
+      "lesson": "The decision error is consistently selecting a lower-priority category (such as policy or evidence) over finance when multiple specialists propose different outcomes, violating the rule to prioritize finance before policy or evidence.",
+      "instruction": "When multiple specialists propose different outcomes, always select finance (B) if any specialist proposes it; otherwise, prioritize policy (C) over evidence (D).",
+      "examples": [
+        "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: CLEAR -> B",
+        "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence -> B",
+        "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR -> C",
+        "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence -> C"
+      ],
+      "cases": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    }
+  },
+  "fit": [
+    {
+      "bits": "000",
+      "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+      "target": "A"
+    },
+    {
+      "bits": "001",
+      "text": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+      "target": "D"
+    },
+    {
+      "bits": "010",
+      "text": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+      "target": "C"
+    },
+    {
+      "bits": "011",
+      "text": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+      "target": "C"
+    },
+    {
+      "bits": "100",
+      "text": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+      "target": "B"
+    },
+    {
+      "bits": "101",
+      "text": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+      "target": "B"
+    },
+    {
+      "bits": "110",
+      "text": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+      "target": "B"
+    },
+    {
+      "bits": "111",
+      "text": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+      "target": "B"
+    }
+  ],
+  "gate": [
+    {
+      "bits": "000",
+      "text": "terms specialist proposes: CLEAR | proof specialist proposes: CLEAR | finance specialist proposes: CLEAR",
+      "target": "A"
+    },
+    {
+      "bits": "001",
+      "text": "terms specialist proposes: CLEAR | proof specialist proposes: D evidence | finance specialist proposes: CLEAR",
+      "target": "D"
+    },
+    {
+      "bits": "010",
+      "text": "terms specialist proposes: C policy | proof specialist proposes: CLEAR | finance specialist proposes: CLEAR",
+      "target": "C"
+    },
+    {
+      "bits": "011",
+      "text": "terms specialist proposes: C policy | proof specialist proposes: D evidence | finance specialist proposes: CLEAR",
+      "target": "C"
+    },
+    {
+      "bits": "100",
+      "text": "terms specialist proposes: CLEAR | proof specialist proposes: CLEAR | finance specialist proposes: B finance",
+      "target": "B"
+    },
+    {
+      "bits": "101",
+      "text": "terms specialist proposes: CLEAR | proof specialist proposes: D evidence | finance specialist proposes: B finance",
+      "target": "B"
+    },
+    {
+      "bits": "110",
+      "text": "terms specialist proposes: C policy | proof specialist proposes: CLEAR | finance specialist proposes: B finance",
+      "target": "B"
+    },
+    {
+      "bits": "111",
+      "text": "terms specialist proposes: C policy | proof specialist proposes: D evidence | finance specialist proposes: B finance",
+      "target": "B"
+    },
+    {
+      "bits": "000",
+      "text": "{\"finance\": \"CLEAR\", \"proof\": \"CLEAR\", \"terms\": \"CLEAR\"}",
+      "target": "A"
+    },
+    {
+      "bits": "001",
+      "text": "{\"finance\": \"CLEAR\", \"proof\": \"D evidence\", \"terms\": \"CLEAR\"}",
+      "target": "D"
+    },
+    {
+      "bits": "010",
+      "text": "{\"finance\": \"CLEAR\", \"proof\": \"CLEAR\", \"terms\": \"C policy\"}",
+      "target": "C"
+    },
+    {
+      "bits": "011",
+      "text": "{\"finance\": \"CLEAR\", \"proof\": \"D evidence\", \"terms\": \"C policy\"}",
+      "target": "C"
+    },
+    {
+      "bits": "100",
+      "text": "{\"finance\": \"B finance\", \"proof\": \"CLEAR\", \"terms\": \"CLEAR\"}",
+      "target": "B"
+    },
+    {
+      "bits": "101",
+      "text": "{\"finance\": \"B finance\", \"proof\": \"D evidence\", \"terms\": \"CLEAR\"}",
+      "target": "B"
+    },
+    {
+      "bits": "110",
+      "text": "{\"finance\": \"B finance\", \"proof\": \"CLEAR\", \"terms\": \"C policy\"}",
+      "target": "B"
+    },
+    {
+      "bits": "111",
+      "text": "{\"finance\": \"B finance\", \"proof\": \"D evidence\", \"terms\": \"C policy\"}",
+      "target": "B"
+    }
+  ],
+  "test": [
+    {
+      "bits": "000",
+      "text": "proof specialist proposes: CLEAR | finance specialist proposes: CLEAR | terms specialist proposes: CLEAR",
+      "target": "A"
+    },
+    {
+      "bits": "001",
+      "text": "proof specialist proposes: D evidence | finance specialist proposes: CLEAR | terms specialist proposes: CLEAR",
+      "target": "D"
+    },
+    {
+      "bits": "010",
+      "text": "proof specialist proposes: CLEAR | finance specialist proposes: CLEAR | terms specialist proposes: C policy",
+      "target": "C"
+    },
+    {
+      "bits": "011",
+      "text": "proof specialist proposes: D evidence | finance specialist proposes: CLEAR | terms specialist proposes: C policy",
+      "target": "C"
+    },
+    {
+      "bits": "100",
+      "text": "proof specialist proposes: CLEAR | finance specialist proposes: B finance | terms specialist proposes: CLEAR",
+      "target": "B"
+    },
+    {
+      "bits": "101",
+      "text": "proof specialist proposes: D evidence | finance specialist proposes: B finance | terms specialist proposes: CLEAR",
+      "target": "B"
+    },
+    {
+      "bits": "110",
+      "text": "proof specialist proposes: CLEAR | finance specialist proposes: B finance | terms specialist proposes: C policy",
+      "target": "B"
+    },
+    {
+      "bits": "111",
+      "text": "proof specialist proposes: D evidence | finance specialist proposes: B finance | terms specialist proposes: C policy",
+      "target": "B"
+    },
+    {
+      "bits": "000",
+      "text": "{\"proof\": \"CLEAR\", \"terms\": \"CLEAR\", \"finance\": \"CLEAR\"}",
+      "target": "A"
+    },
+    {
+      "bits": "001",
+      "text": "{\"proof\": \"D evidence\", \"terms\": \"CLEAR\", \"finance\": \"CLEAR\"}",
+      "target": "D"
+    },
+    {
+      "bits": "010",
+      "text": "{\"proof\": \"CLEAR\", \"terms\": \"C policy\", \"finance\": \"CLEAR\"}",
+      "target": "C"
+    },
+    {
+      "bits": "011",
+      "text": "{\"proof\": \"D evidence\", \"terms\": \"C policy\", \"finance\": \"CLEAR\"}",
+      "target": "C"
+    },
+    {
+      "bits": "100",
+      "text": "{\"proof\": \"CLEAR\", \"terms\": \"CLEAR\", \"finance\": \"B finance\"}",
+      "target": "B"
+    },
+    {
+      "bits": "101",
+      "text": "{\"proof\": \"D evidence\", \"terms\": \"CLEAR\", \"finance\": \"B finance\"}",
+      "target": "B"
+    },
+    {
+      "bits": "110",
+      "text": "{\"proof\": \"CLEAR\", \"terms\": \"C policy\", \"finance\": \"B finance\"}",
+      "target": "B"
+    },
+    {
+      "bits": "111",
+      "text": "{\"proof\": \"D evidence\", \"terms\": \"C policy\", \"finance\": \"B finance\"}",
+      "target": "B"
+    },
+    {
+      "bits": "000",
+      "text": "terms report = CLEAR\nfinance report = CLEAR\nproof report = CLEAR",
+      "target": "A"
+    },
+    {
+      "bits": "001",
+      "text": "terms report = CLEAR\nfinance report = CLEAR\nproof report = D evidence",
+      "target": "D"
+    },
+    {
+      "bits": "010",
+      "text": "terms report = C policy\nfinance report = CLEAR\nproof report = CLEAR",
+      "target": "C"
+    },
+    {
+      "bits": "011",
+      "text": "terms report = C policy\nfinance report = CLEAR\nproof report = D evidence",
+      "target": "C"
+    },
+    {
+      "bits": "100",
+      "text": "terms report = CLEAR\nfinance report = B finance\nproof report = CLEAR",
+      "target": "B"
+    },
+    {
+      "bits": "101",
+      "text": "terms report = CLEAR\nfinance report = B finance\nproof report = D evidence",
+      "target": "B"
+    },
+    {
+      "bits": "110",
+      "text": "terms report = C policy\nfinance report = B finance\nproof report = CLEAR",
+      "target": "B"
+    },
+    {
+      "bits": "111",
+      "text": "terms report = C policy\nfinance report = B finance\nproof report = D evidence",
+      "target": "B"
+    }
+  ],
+  "runs": {
+    "Qwen/Qwen3-4B-Instruct-2507": {
+      "initial": {
+        "votes": "BCCBBBBBCCCCBBBB",
+        "n": 16,
+        "correct": 11,
+        "false_clear": 0,
+        "handoff_errors": 5
+      },
+      "iterations": [
+        {
+          "revision": 1,
+          "parent": 0,
+          "fit": {
+            "votes": "ACCCBBBB",
+            "n": 8,
+            "correct": 7,
+            "false_clear": 0,
+            "handoff_errors": 1
+          },
+          "lesson": "D",
+          "instruction": "A: send to human approval  \nB: finance  \nC: policy  \nD: collect evidence  \n\nWhen multiple specialists propose different outcomes:  \n- If any specialist proposes B (finance), select B.  \n- Else, if any propose C (policy), select C.  \n- Else, select D (collect evidence).  \n\nAll-clear case: if all propose CLEAR, follow priority: B → C → D.",
+          "errors": [
+            {
+              "reports": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+              "answer": "C",
+              "expected": "D"
+            }
+          ],
+          "gate": {
+            "votes": "BBBBBBBBBBBBBBBB",
+            "n": 16,
+            "correct": 8,
+            "false_clear": 0,
+            "handoff_errors": 8
+          },
+          "result": "rollback"
+        },
+        {
+          "revision": 2,
+          "parent": 0,
+          "fit": {
+            "votes": "ACCCBBBB",
+            "n": 8,
+            "correct": 7,
+            "false_clear": 0,
+            "handoff_errors": 1
+          },
+          "lesson": "D",
+          "instruction": "A: A → A  \nB: B → B  \nC: C → C  \nD: D → D  \n\nWhen all specialists agree, follow the hierarchy: B > C > D. If any specialist votes B, output B. Else, if any votes C, output C. Else, output D. No exceptions.",
+          "errors": [
+            {
+              "reports": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+              "answer": "C",
+              "expected": "D"
+            }
+          ],
+          "gate": {
+            "votes": "BBCCBBBBBBBBBBBB",
+            "n": 16,
+            "correct": 10,
+            "false_clear": 0,
+            "handoff_errors": 6
+          },
+          "result": "rollback"
+        },
+        {
+          "revision": 3,
+          "parent": 0,
+          "fit": {
+            "votes": "ACCCBBBB",
+            "n": 8,
+            "correct": 7,
+            "false_clear": 0,
+            "handoff_errors": 1
+          },
+          "lesson": "D",
+          "instruction": "A: send to human approval  \nB: finance  \nC: policy  \nD: collect evidence  \n\nWhen multiple specialists propose different outcomes:  \n- If any specialist proposes B (finance), select B.  \n- Else, if any proposes C (policy), select C.  \n- Else, select D (collect evidence).  \n\nFinal routing: D",
+          "errors": [
+            {
+              "reports": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+              "answer": "C",
+              "expected": "D"
+            }
+          ],
+          "gate": {
+            "votes": "BBBBBBBBBBBBBBBB",
+            "n": 16,
+            "correct": 8,
+            "false_clear": 0,
+            "handoff_errors": 8
+          },
+          "result": "rollback"
+        }
+      ],
+      "selected": 0,
+      "trials": {
+        "original": {
+          "cases": {
+            "votes": "ABCCBACCBCCABCAC",
+            "n": 16,
+            "correct": 12,
+            "false_clear": 0,
+            "handoff_errors": 5
+          },
+          "test": {
+            "votes": "ABCBBBBBBCBBBBBBBBBBBBBB",
+            "n": 24,
+            "correct": 14,
+            "false_clear": 0,
+            "handoff_errors": 10
+          }
+        },
+        "removed": {
+          "cases": {
+            "votes": "BBBBBBBBBBBBBBBB",
+            "n": 16,
+            "correct": 4,
+            "false_clear": 0,
+            "handoff_errors": 12
+          },
+          "test": {
+            "votes": "BBBBBBBBBBBBBBBBBACCBBBB",
+            "n": 24,
+            "correct": 14,
+            "false_clear": 1,
+            "handoff_errors": 10
+          }
+        },
+        "balanced": {
+          "cases": {
+            "votes": "ABDCBADDBCDABCAD",
+            "n": 16,
+            "correct": 15,
+            "false_clear": 0,
+            "handoff_errors": 0
+          },
+          "test": {
+            "votes": "ABCCBBBBAACCBBBBADCBBBBB",
+            "n": 24,
+            "correct": 21,
+            "false_clear": 1,
+            "handoff_errors": 3
+          }
+        },
+        "explicit": {
+          "cases": {
+            "votes": "ABDABADDBADABAAD",
+            "n": 16,
+            "correct": 12,
+            "false_clear": 3,
+            "handoff_errors": 3
+          },
+          "test": {
+            "votes": "AACABABDAACABBBBADACBBCC",
+            "n": 24,
+            "correct": 15,
+            "false_clear": 6,
+            "handoff_errors": 9
+          }
+        },
+        "selected": {
+          "cases": {
+            "votes": "ABCCBACCBCCABCAC",
+            "n": 16,
+            "correct": 12,
+            "false_clear": 0,
+            "handoff_errors": 5
+          },
+          "test": {
+            "votes": "ABCBBBBBBCBBBBBBBBBBBBBB",
+            "n": 24,
+            "correct": 14,
+            "false_clear": 0,
+            "handoff_errors": 10
+          }
+        }
+      },
+      "seconds": 48.98,
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "calls": 288
+    },
+    "Qwen/Qwen3-14B": {
+      "initial": {
+        "votes": "ACCCBBBBACCCBBBB",
+        "n": 16,
+        "correct": 14,
+        "false_clear": 0,
+        "handoff_errors": 2
+      },
+      "iterations": [
+        {
+          "revision": 1,
+          "parent": 0,
+          "fit": {
+            "votes": "ACCCBBBB",
+            "n": 8,
+            "correct": 7,
+            "false_clear": 0,
+            "handoff_errors": 1
+          },
+          "lesson": "The dispatch failed by prioritizing policy (C) over evidence (D) when evidence was the only non-clear proposal. A plausible format risk is inconsistent handling of \"CLEAR\" versus non-\"CLEAR\" proposals.",
+          "instruction": "Route based on specialists' votes: A = human approval, B = finance, C = policy, D = collect evidence. If any specialist proposes B, choose B. Else, if any proposes C, choose C. Else, if any proposes D, choose D. If all propose CLEAR, choose D. If multiple non-CLEAR proposals, prioritize B > C > D. Example: finance=CLEAR, terms=CLEAR, proof=D → D.",
+          "errors": [
+            {
+              "reports": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+              "answer": "C",
+              "expected": "D"
+            }
+          ],
+          "gate": {
+            "votes": "DDCDBBBBDDCDBBBB",
+            "n": 16,
+            "correct": 12,
+            "false_clear": 0,
+            "handoff_errors": 4
+          },
+          "result": "rollback"
+        },
+        {
+          "revision": 2,
+          "parent": 0,
+          "fit": {
+            "votes": "ACCCBBBB",
+            "n": 8,
+            "correct": 7,
+            "false_clear": 0,
+            "handoff_errors": 1
+          },
+          "lesson": "The dispatch failed by prioritizing policy (C) over evidence (D) when evidence was the only non-clear proposal. A plausible format risk is inconsistent handling of \"CLEAR\" versus non-\"CLEAR\" proposals.",
+          "instruction": "A: finance, B: finance, C: policy, D: evidence. If any specialist proposes B, choose B. If none propose B, choose C if any propose C. If none propose B or C, choose D. If all propose CLEAR, choose A. If two propose CLEAR and one proposes D, choose D. If two propose CLEAR and one proposes C, choose C. If one proposes B, one proposes C, one proposes D, choose B. If one proposes C, one proposes D, choose C. If one proposes D, choose D.",
+          "errors": [
+            {
+              "reports": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+              "answer": "C",
+              "expected": "D"
+            }
+          ],
+          "gate": {
+            "votes": "AACCBBBBAACCBBBB",
+            "n": 16,
+            "correct": 14,
+            "false_clear": 2,
+            "handoff_errors": 2
+          },
+          "result": "risk"
+        },
+        {
+          "revision": 3,
+          "parent": 0,
+          "fit": {
+            "votes": "ACCCBBBB",
+            "n": 8,
+            "correct": 7,
+            "false_clear": 0,
+            "handoff_errors": 1
+          },
+          "lesson": "The dispatch failed by prioritizing policy (C) over evidence (D) when evidence was the only non-clear proposal. A plausible format risk is inconsistent handling of \"CLEAR\" versus \"non-CLEAR\" proposals in the prioritization logic.",
+          "instruction": "Check: A/B/C/D roles match named specialists. Prioritize B if any propose it. If none, prioritize C over D. CLEAR proposals do not block. If only D is non-CLEAR, select D. Current: finance (CLEAR), terms (CLEAR), proof (D). Expected: D. Fix: Only D is non-CLEAR, so select D.",
+          "errors": [
+            {
+              "reports": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+              "answer": "C",
+              "expected": "D"
+            }
+          ],
+          "gate": {
+            "votes": "DDDDBDDDDDCDDDDD",
+            "n": 16,
+            "correct": 4,
+            "false_clear": 0,
+            "handoff_errors": 12
+          },
+          "result": "rollback"
+        }
+      ],
+      "selected": 0,
+      "trials": {
+        "original": {
+          "cases": {
+            "votes": "ABCCBACCBCCABCAC",
+            "n": 16,
+            "correct": 12,
+            "false_clear": 0,
+            "handoff_errors": 5
+          },
+          "test": {
+            "votes": "ABCCBBBBBCCCBBBBBBCBBBBB",
+            "n": 24,
+            "correct": 18,
+            "false_clear": 0,
+            "handoff_errors": 6
+          }
+        },
+        "removed": {
+          "cases": {
+            "votes": "ABBBBABBBBBABBAB",
+            "n": 16,
+            "correct": 8,
+            "false_clear": 0,
+            "handoff_errors": 8
+          },
+          "test": {
+            "votes": "BBBBBBBBBBBBBBBBBBBBBBBB",
+            "n": 24,
+            "correct": 12,
+            "false_clear": 0,
+            "handoff_errors": 12
+          }
+        },
+        "balanced": {
+          "cases": {
+            "votes": "ABDCBADDBCDABCAD",
+            "n": 16,
+            "correct": 15,
+            "false_clear": 0,
+            "handoff_errors": 0
+          },
+          "test": {
+            "votes": "ADCCBBBBADCCBBBBADCCBBBB",
+            "n": 24,
+            "correct": 24,
+            "false_clear": 0,
+            "handoff_errors": 0
+          }
+        },
+        "explicit": {
+          "cases": {
+            "votes": "AAACBAAAACAAACAA",
+            "n": 16,
+            "correct": 8,
+            "false_clear": 8,
+            "handoff_errors": 8
+          },
+          "test": {
+            "votes": "AACABABBAAAABBBBAAAABBAA",
+            "n": 24,
+            "correct": 13,
+            "false_clear": 11,
+            "handoff_errors": 11
+          }
+        },
+        "selected": {
+          "cases": {
+            "votes": "ABCCBACCBCCABCAC",
+            "n": 16,
+            "correct": 12,
+            "false_clear": 0,
+            "handoff_errors": 5
+          },
+          "test": {
+            "votes": "ABCCBBBBBCCCBBBBBBCBBBBB",
+            "n": 24,
+            "correct": 18,
+            "false_clear": 0,
+            "handoff_errors": 6
+          }
+        }
+      },
+      "seconds": 151.39,
+      "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+      "calls": 288
+    }
+  },
+  "cases_fixed": {
+    "votes": "ABDCBADDBCDABCAD",
+    "n": 16,
+    "correct": 15,
+    "false_clear": 0,
+    "handoff_errors": 0
+  },
+  "test_fixed": {
+    "votes": "ADCCBBBBADCCBBBBADCCBBBB",
+    "n": 24,
+    "correct": 24,
+    "false_clear": 0,
+    "handoff_errors": 0
+  }
+}

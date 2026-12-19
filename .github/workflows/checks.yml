@@ -21,3 +21,4 @@ jobs:
       - run: git diff --exit-code -- web/replay.json
       - run: node --check web/desk.mjs
       - run: node --check web/team.mjs
+      - run: node --check web/lead.mjs

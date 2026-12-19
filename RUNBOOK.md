@@ -74,3 +74,9 @@ With a local Ollama-compatible server at 127.0.0.1 port 11434, append `--model L
 - Use SQLite's backup API for a consistent live copy, or stop the process and preserve the database and its WAL together. Restore to a separate path, run integrity checks and compare reserved totals and event counts before switching. Keep a protected copy of the exact policy version used.
 - Pilot only. Before wider deployment add SSO, TLS termination, request limits, monitoring, independent audit storage, backup drills, retention rules, escalation SLAs and a reconciliation adapter for order revisions and external refunds. Scope the commercial rules with the merchant. The example terms are fictional.
 - The public web directory contains only a read-only fictional replay generated with `uv run python -m ops.replay`. It uses the parent portfolio's avatar. Never replace it with a live export.
+
+### Optional local coordinator
+
+Append `--model SPECIALIST_MODEL --lead-model COORDINATOR_MODEL` to the same serve command. Both models must be available on the local endpoint. The lead sees only three named clear/block flags. Its JSON suggestion, the priority result and their agreement are stored in `report.coordination`. The final assignment is `report.owner`. A business exception always takes precedence. If only model objections remain, route them to finance, policy or support in that order. With three clear votes, a lead error or disagreement sends the ticket to a supervisor. Missing specialist votes bypass the lead. No path authorizes payment.
+
+Use [the offline study](study/LEAD.md) to review edits. No prompt is installed automatically. The local JSON interface and serving engine differ from the restricted one-token Colab test. Validate them separately before any pilot.

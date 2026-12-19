@@ -1,5 +1,9 @@
 # Return Ops
 
+[**主控对照 / 4B、14B 与固定优先级**](https://mryakbuilds.github.io/fieldnotes-ai/returns/lead.html) · [实验设计和逐轮输出](study/LEAD.md)
+
+N03 和 N07 的三票完全相同，正确去向却不同。固定专业角色的输出，在 Colab T4 上用 NF4 重跑，两个主控都从旧提示的 12/16 提升到均衡示例的 15/16，追平固定优先级。均衡示例由人工设计。模型自己提出的六版指令全部回滚。查看逐单分流、24 条格式测试和模型改写原文。
+
 [**真实模型协作回放 / Qwen3 on Colab**](https://mryakbuilds.github.io/fieldnotes-ai/returns/team.html) · [Method, failures and run files](study/)
 
 为什么三个角色都投了通过，工单仍应拦下？查看 9 张工单的真实模型建议、2 次纠错和 5 次提示词改版。第二套实验中，主控在 16 张新工单上只分对 5 张。我们保留了全部失败记录，没有把模型自动接到审批权限上。
@@ -53,6 +57,6 @@ flowchart LR
 
 ## Evidence and boundaries
 
-- 33 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
+- 38 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
 - Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
 - **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).

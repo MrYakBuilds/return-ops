@@ -17,3 +17,4 @@ users*.json
 /retry.json
 /repair.json
 /team-run.json
+/coordinator.json

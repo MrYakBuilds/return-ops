@@ -52,6 +52,7 @@ def main():
     for key in ("db", "users", "policies"):
         serve.add_argument("--" + key, required=True)
     serve.add_argument("--model")
+    serve.add_argument("--lead-model", help="optional local coordinator with checked routing")
     sub.add_parser("init-users").add_argument("path")
     args = cli.parse_args()
     if args.action == "demo":
@@ -87,11 +88,13 @@ def main():
 
         try:
             users = json.loads(Path(args.users).read_text(encoding="utf-8"))
+            if args.lead_model and not args.model:
+                cli.error("--lead-model requires --model")
             app = create_app(
                 args.db,
                 Book.read(args.policies),
                 users,
-                local_model(args.model) if args.model else None,
+                local_model(args.model, args.lead_model) if args.model else None,
             )
         except ValueError:
             cli.error("Invalid users or policy configuration")

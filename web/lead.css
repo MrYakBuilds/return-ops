@@ -1,0 +1,134 @@
+#main .intro {
+  margin-bottom: 18px;
+}
+#main .intro p {
+  max-width: 880px;
+}
+#main h1 {
+  text-wrap: balance;
+}
+#main .scene {
+  margin-bottom: 20px;
+}
+#main .case-list button[aria-pressed='true'] .bad {
+  color: #ffbbad;
+}
+#main .tools {
+  flex-wrap: wrap;
+}
+#main table {
+  font-variant-numeric: tabular-nums;
+}
+#main table td,
+#main table th {
+  padding: 11px 12px;
+}
+#main table td:first-child {
+  white-space: normal;
+}
+#main .scoreline {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+#main .scoreline strong {
+  min-width: 54px;
+  text-align: right;
+  font-size: 17px;
+}
+#main .scoreline span {
+  min-width: 110px;
+}
+#main .trackbox {
+  flex: 1;
+  height: 12px;
+  border-radius: 6px;
+  background: #e6eae9;
+  overflow: hidden;
+}
+#main .trackbox i {
+  display: block;
+  height: 100%;
+  background: var(--link);
+}
+#main .scoreline:last-child i {
+  background: var(--green);
+}
+#main .messages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+#main .messages div {
+  background: #f2f5f4;
+  border-radius: 10px;
+  padding: 12px;
+}
+#main .messages b {
+  display: block;
+}
+#main .flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+#main .flow b {
+  font-size: 20px;
+  display: block;
+}
+#main blockquote {
+  overflow-wrap: anywhere;
+}
+#main .stamp {
+  background: #e6efff;
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: #15418a;
+}
+#main .caption {
+  font-size: 14px;
+  margin-top: 12px;
+}
+#main .case-list {
+  margin: 16px 0;
+}
+@media (max-width: 700px) {
+  #main .scene {
+    padding: 14px;
+  }
+  #main table td,
+  #main table th {
+    padding: 9px 6px;
+    font-size: 12px;
+  }
+  #main .messages div {
+    padding: 9px;
+  }
+  #main .flow b {
+    font-size: 16px;
+  }
+  #main .flow small,
+  #main .messages small {
+    font-size: 12px;
+  }
+  #main .scoreline span {
+    min-width: 86px;
+    font-size: 13px;
+  }
+  #main .scoreline strong {
+    min-width: 42px;
+    font-size: 15px;
+  }
+  #main .scoreline {
+    gap: 6px;
+  }
+  #main .scoreline .trackbox {
+    height: 9px;
+  }
+  #main .tools button {
+    font-size: 13px;
+  }
+}
