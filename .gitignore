@@ -20,3 +20,5 @@ users*.json
 /coordinator.json
 /inquiry.json
 /transfer.json
+/memory.json
+/counts.json

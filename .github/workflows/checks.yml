@@ -23,3 +23,4 @@ jobs:
       - run: node --check web/team.mjs
       - run: node --check web/lead.mjs
       - run: node --check web/inquiry.mjs
+      - run: node --check web/memory.mjs

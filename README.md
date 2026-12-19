@@ -1,5 +1,9 @@
 # Return Ops
 
+[**长期记忆与持续学习 / Real data replay**](https://mryakbuilds.github.io/fieldnotes-ai/returns/memory.html) · [数据来源、实验结果与论文](study/MEMORY.md)
+
+旧策略在什么情况下会失效？我把售后规则版本管理的问题带到纽约市 TLC 的公开数据上，用 16,652,146 条行程记录回放两次收费变化。系统监测预测偏差，用次日数据验证候选模型，保留旧版供历史查询。Qwen 发起的两次复核与数值检测一致，但有一次把偏差方向说反了。交互页保留了原文。
+
 [**主控查证与策略学习 / Evidence audit**](https://mryakbuilds.github.io/fieldnotes-ai/returns/inquiry.html) · [实验与论文](study/INQUIRY.md)
 
 主控通过查证纠正了 N07 的漏判。自改建议通过验证后，在 48 张新工单上却从 36 张分对降到 32 张。第二轮将查询策略与期限核算分开，在另外 96 张模拟工单上做对照。用同一个学习策略查 50 次，14B 复核分对 87 张，程序核算分对 96 张。页面可以调整签收天数、投票和条款数，直接运行训练后的查询策略。
@@ -27,7 +31,7 @@ N03 和 N07 的三票完全相同，正确去向却不同。固定专业角色�
 | [Policy search](ops/policy.py) | [Compare conflicting clauses](https://mryakbuilds.github.io/fieldnotes-ai/returns/#policy) | LangChain runnables filter by market, product category, reason and date, then rank Chinese bigrams and English words with BM25. A higher rank never discards a conflicting rule. |
 | [Case desk](ops/desk.py) | [Inspect the handoff](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk) | LangGraph routes parallel checks, evidence requests and supervisor exceptions. A separate human role reserves funds locally. No payment connector. |
 
-Built in December 2026 to revisit questions from e-commerce and my 2025 study of LangChain. The three modules share an install, a data contract and integration tests. No customer records, invoices, real policies or production metrics are included.
+Built in December 2026 to revisit questions from e-commerce and my 2025 study of LangChain. The three modules share an install, a data contract and integration tests. The returns desk uses fictional fixtures. The separate memory study uses aggregate public taxi data.
 
 ## Run locally
 
@@ -61,6 +65,6 @@ flowchart LR
 
 ## Evidence and boundaries
 
-- 45 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
+- 50 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
 - Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
 - **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).

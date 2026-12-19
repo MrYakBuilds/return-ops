@@ -261,7 +261,7 @@ function render() {
 <nav>${[t('01 旧案', '01 Replay'), t('02 新题', '02 Test'), t('03 学习', '03 Learn'), t('04 复测', '04 Retest')].map((label, i) => btn('page', i, page, label)).join('')}</nav>
 ${page === 0 ? '<div class="pair">' + [2, 6].map((i) => review(data.archive, i, 'selected')).join('') + '</div><p>' + t('N07 的条款角色漏掉了 14 天和 21 天的冲突。下表回放上次 16 张模拟工单，沿用模型当时的投票。', 'On N07 the specialist missed conflicting 14- and 21-day limits. These 16 synthetic tickets use votes saved from the previous model run.') + '</p><h2>' + t('16 张旧工单', '16 archived tickets') + '</h2>' + table(data.archive, methods) + explore(data.archive) : page === 1 ? study() : page === 2 ? learn() : transfer()}
 <footer><p>${t('离线实验对每单都跑了全查对照，表中查证数按各策略实际选择计。14B 权重冻结，人工保留审批权。', 'Offline control reads every case. Read counts reflect each policy’s selections. Frozen 14B weights. Human approval required.')}</p>
-<a href="https://github.com/MrYakBuilds/return-ops/blob/main/study/INQUIRY.md">${t('实验报告', 'Study')} ↗</a> <a href="./inquiry.json">JSON ↗</a></footer>`
+<a href="https://github.com/MrYakBuilds/return-ops/blob/main/study/INQUIRY.md">${t('实验报告', 'Study')} ↗</a> <a href="./inquiry.json">JSON ↗</a> <a href="./memory.html">${t("下一步 · 长期记忆","Next · Long-term memory")} ↗</a></footer>`
   if (page === 3) simulate()
 }
 $('#main').onclick = (e) => {
