@@ -1,0 +1,54 @@
+# Return Ops
+
+**电商售后 / LangChain 条款检索 / LangGraph 复核**
+[在线工单回放](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk) · [部署和操作手册](RUNBOOK.md) · [测试](tests/) · [项目时间线](https://mryakbuilds.github.io/fieldnotes-ai/learn/#recent)
+
+一张订单实付 120 元。两笔申请分别为 76 元、68 元。两位同事各自打开工单时，系统都显示余额充足。如果两人同时点批准，会发生什么？
+
+打开 [RT-108](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk)，切换到“处理后”。第一笔占用 76 元后，第二笔可用 44 元，超出 24 元。系统重新核对余额，拒绝第二笔预留。另一张工单 RT-102 展示凭证补交和再次审批。所有案例均为虚构，回放由代码生成。
+
+## Three projects, one case history
+
+| Project | Start here | Operational behavior |
+| --- | --- | --- |
+| [Returns ledger](ops/ledger.py) | [Reconcile a CSV batch](https://mryakbuilds.github.io/fieldnotes-ai/returns/#ledger) | Immutable order snapshots, all-or-nothing intake, duplicate replay, outstanding exposure and CSV export |
+| [Policy search](ops/policy.py) | [Compare conflicting clauses](https://mryakbuilds.github.io/fieldnotes-ai/returns/#policy) | LangChain runnables filter by market, product category, reason and date, then rank Chinese bigrams and English words with BM25. A higher rank never discards a conflicting rule. |
+| [Case desk](ops/desk.py) | [Inspect the handoff](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk) | LangGraph routes parallel checks, evidence requests and supervisor exceptions. A separate human role reserves funds locally. No payment connector. |
+
+Built in December 2026 to revisit questions from e-commerce and my 2025 study of LangChain. The three modules share an install, a data contract and integration tests. No customer records, invoices, real policies or production metrics are included.
+
+## Run locally
+
+Use Python 3.12 and uv from the repository root. Dependencies are pinned in [uv.lock](uv.lock). No provider account is required.
+
+```sh
+uv sync --locked
+uv run python -m ops reconcile fixtures/orders.csv fixtures/claims.csv --shop DEMO --db sample.sqlite
+uv run python -m ops search CN GEAR DAMAGE 2026-07-05 photo
+uv run python -m ops demo
+uv run python -m unittest discover -s tests -v
+```
+
+The first command after setup reports CNY 24.00 of exposure on OD-107. CSV amounts are integer minor units. The search returns two contradictory sources. The demo uses its own temporary database and prints both snapshots. To use the HTTP service with separate operator identities follow [the runbook](RUNBOOK.md).
+
+```mermaid
+flowchart LR
+    Orders[Orders + claims] --> Ledger[(SQLite)]
+    Ledger --> Finance[Balance role]
+    Ledger --> Terms[Policy role]
+    Terms --> Proof[Evidence role]
+    Finance --> S[Supervisor]
+    Proof --> S
+    S -->|Exception| Ops[Analyst]
+    Ops -->|Record evidence| Ledger
+    S -->|Clear| R[Reviewer]
+    R -->|Version + policy + available balance| Ledger
+```
+
+**Rules mode** runs offline, including the public replay. **Model mode** adds three role-specific reviews against a local model. Each may inspect one read-only observation before a final vote. Model failure, dissent or invalid output blocks automatic progression. The supervisor is deterministic. Only an authenticated reviewer can approve. See [tests for failure, veto, tool budgets and races](tests/test_ops.py).
+
+## Evidence and boundaries
+
+- 26 automated tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence and an actual loopback HTTP round trip. Model tests use injected responses. A live model was not benchmarked.
+- Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
+- **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).

@@ -1,0 +1,1829 @@
+{
+  "initial": [
+    {
+      "case": {
+        "case_id": "RT-101",
+        "order_id": "OD-101",
+        "filed": "2026-07-03",
+        "amount": 23500,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-101",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-01",
+        "paid": 25900,
+        "credited": 4000
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 25900,
+          "credited": 4000,
+          "available": 21900,
+          "requested": 23500,
+          "currency": "CNY",
+          "shortfall": 1600,
+          "vote": "escalate"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 2,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "finance",
+        "issues": [
+          "over_balance"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-101"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-102",
+        "order_id": "OD-102",
+        "filed": "2026-07-05",
+        "amount": 14900,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": false
+      },
+      "order": {
+        "order_id": "OD-102",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-01",
+        "paid": 14900,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 14900,
+          "credited": 0,
+          "available": 14900,
+          "requested": 14900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 4,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [
+            "photo"
+          ],
+          "defined": true,
+          "vote": "escalate"
+        },
+        "mode": "rules",
+        "owner": "support",
+        "issues": [
+          "missing_proof"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-102"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-103",
+        "order_id": "OD-103",
+        "filed": "2026-07-15",
+        "amount": 32900,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-103",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-02",
+        "paid": 39900,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "review",
+      "report": {
+        "finance": {
+          "paid": 39900,
+          "credited": 0,
+          "available": 39900,
+          "requested": 32900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 13,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-103"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-104",
+        "order_id": "OD-104",
+        "filed": "2026-07-05",
+        "amount": 45200,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-104",
+        "market": "CN",
+        "category": "GEAR",
+        "currency": "CNY",
+        "delivered": "2026-07-02",
+        "paid": 56200,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 56200,
+          "credited": 0,
+          "available": 56200,
+          "requested": 45200,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "conflict",
+          "citations": [
+            {
+              "ref": "CN-G1",
+              "market": "CN",
+              "category": "GEAR",
+              "reason": "DAMAGE",
+              "start": "2026-01-01",
+              "end": null,
+              "days": 7,
+              "requires": [
+                "receipt"
+              ],
+              "text": "配件破损凭收据。 Damage needs receipt."
+            },
+            {
+              "ref": "CN-G2",
+              "market": "CN",
+              "category": "GEAR",
+              "reason": "DAMAGE",
+              "start": "2026-06-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "photo"
+              ],
+              "text": "配件破损需照片。 Damage needs photo."
+            }
+          ],
+          "days": null,
+          "requires": []
+        },
+        "partner": {
+          "age": 3,
+          "allowed": null,
+          "status": "conflict",
+          "vote": "escalate",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": false,
+          "vote": "escalate"
+        },
+        "mode": "rules",
+        "owner": "policy",
+        "issues": [
+          "policy_conflict"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-104"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-105",
+        "order_id": "OD-105",
+        "filed": "2026-07-05",
+        "amount": 9990,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-105",
+        "market": "EU",
+        "category": "HOME",
+        "currency": "EUR",
+        "delivered": "2026-07-02",
+        "paid": 9990,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 9990,
+          "credited": 0,
+          "available": 9990,
+          "requested": 9990,
+          "currency": "EUR",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "missing",
+          "citations": [],
+          "days": null,
+          "requires": []
+        },
+        "partner": {
+          "age": 3,
+          "allowed": null,
+          "status": "missing",
+          "vote": "escalate",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": false,
+          "vote": "escalate"
+        },
+        "mode": "rules",
+        "owner": "policy",
+        "issues": [
+          "policy_missing"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-105"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-106",
+        "order_id": "OD-106",
+        "filed": "2026-06-12",
+        "amount": 15900,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-106",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-06-01",
+        "paid": 15900,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 15900,
+          "credited": 0,
+          "available": 15900,
+          "requested": 15900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H1",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-01-01",
+              "end": "2026-07-01",
+              "days": 7,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后七天内申请。 Damage needs receipt and photo within 7 days."
+            }
+          ],
+          "days": 7,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 11,
+          "allowed": 7,
+          "status": "resolved",
+          "vote": "escalate",
+          "expired": true
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "policy",
+        "issues": [
+          "outside_window"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-106"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-107",
+        "order_id": "OD-107",
+        "filed": "2026-07-07",
+        "amount": 7600,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-107",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-05",
+        "paid": 12000,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "review",
+      "report": {
+        "finance": {
+          "paid": 12000,
+          "credited": 0,
+          "available": 12000,
+          "requested": 7600,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 2,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-107"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-108",
+        "order_id": "OD-107",
+        "filed": "2026-07-08",
+        "amount": 6800,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-107",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-05",
+        "paid": 12000,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "review",
+      "report": {
+        "finance": {
+          "paid": 12000,
+          "credited": 0,
+          "available": 12000,
+          "requested": 6800,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 3,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-107"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-109",
+        "order_id": "OD-108",
+        "filed": "2026-07-10",
+        "amount": 9800,
+        "reason": "CHANGE",
+        "receipt": true,
+        "photo": false
+      },
+      "order": {
+        "order_id": "OD-108",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-08",
+        "paid": 9800,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "review",
+      "report": {
+        "finance": {
+          "paid": 9800,
+          "credited": 0,
+          "available": 9800,
+          "requested": 9800,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H3",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "CHANGE",
+              "start": "2026-01-01",
+              "end": null,
+              "days": 7,
+              "requires": [
+                "receipt"
+              ],
+              "text": "变更申请需凭证，签收后七天内提交。 Change needs receipt within 7 days."
+            }
+          ],
+          "days": 7,
+          "requires": [
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 2,
+          "allowed": 7,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-108"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        }
+      ]
+    }
+  ],
+  "ledger": [
+    {
+      "order": "OD-101",
+      "currency": "CNY",
+      "paid": 25900,
+      "credited": 4000,
+      "cases": 1,
+      "reserved": 0,
+      "available": 21900,
+      "pending": 23500,
+      "exposure": 1600
+    },
+    {
+      "order": "OD-102",
+      "currency": "CNY",
+      "paid": 14900,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 14900,
+      "pending": 14900,
+      "exposure": 0
+    },
+    {
+      "order": "OD-103",
+      "currency": "CNY",
+      "paid": 39900,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 39900,
+      "pending": 32900,
+      "exposure": 0
+    },
+    {
+      "order": "OD-104",
+      "currency": "CNY",
+      "paid": 56200,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 56200,
+      "pending": 45200,
+      "exposure": 0
+    },
+    {
+      "order": "OD-105",
+      "currency": "EUR",
+      "paid": 9990,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 9990,
+      "pending": 9990,
+      "exposure": 0
+    },
+    {
+      "order": "OD-106",
+      "currency": "CNY",
+      "paid": 15900,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 15900,
+      "pending": 15900,
+      "exposure": 0
+    },
+    {
+      "order": "OD-107",
+      "currency": "CNY",
+      "paid": 12000,
+      "credited": 0,
+      "cases": 2,
+      "reserved": 0,
+      "available": 12000,
+      "pending": 14400,
+      "exposure": 2400
+    },
+    {
+      "order": "OD-108",
+      "currency": "CNY",
+      "paid": 9800,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 9800,
+      "pending": 9800,
+      "exposure": 0
+    }
+  ],
+  "final": [
+    {
+      "case": {
+        "case_id": "RT-101",
+        "order_id": "OD-101",
+        "filed": "2026-07-03",
+        "amount": 23500,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-101",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-01",
+        "paid": 25900,
+        "credited": 4000
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 25900,
+          "credited": 4000,
+          "available": 21900,
+          "requested": 23500,
+          "currency": "CNY",
+          "shortfall": 1600,
+          "vote": "escalate"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 2,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "finance",
+        "issues": [
+          "over_balance"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-101"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-102",
+        "order_id": "OD-102",
+        "filed": "2026-07-05",
+        "amount": 14900,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-102",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-01",
+        "paid": 14900,
+        "credited": 0
+      },
+      "version": 4,
+      "state": "approved",
+      "report": {
+        "finance": {
+          "paid": 14900,
+          "credited": 0,
+          "available": 14900,
+          "requested": 14900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 4,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-102"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        },
+        {
+          "version": 2,
+          "actor": "OPS",
+          "action": "new",
+          "detail": {
+            "version": 1,
+            "kind": "photo"
+          }
+        },
+        {
+          "version": 3,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        },
+        {
+          "version": 4,
+          "actor": "LEAD",
+          "action": "approved",
+          "detail": {
+            "version": 3,
+            "decision": "approved",
+            "reason": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-103",
+        "order_id": "OD-103",
+        "filed": "2026-07-15",
+        "amount": 32900,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-103",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-02",
+        "paid": 39900,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "review",
+      "report": {
+        "finance": {
+          "paid": 39900,
+          "credited": 0,
+          "available": 39900,
+          "requested": 32900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 13,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-103"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-104",
+        "order_id": "OD-104",
+        "filed": "2026-07-05",
+        "amount": 45200,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-104",
+        "market": "CN",
+        "category": "GEAR",
+        "currency": "CNY",
+        "delivered": "2026-07-02",
+        "paid": 56200,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 56200,
+          "credited": 0,
+          "available": 56200,
+          "requested": 45200,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "conflict",
+          "citations": [
+            {
+              "ref": "CN-G1",
+              "market": "CN",
+              "category": "GEAR",
+              "reason": "DAMAGE",
+              "start": "2026-01-01",
+              "end": null,
+              "days": 7,
+              "requires": [
+                "receipt"
+              ],
+              "text": "配件破损凭收据。 Damage needs receipt."
+            },
+            {
+              "ref": "CN-G2",
+              "market": "CN",
+              "category": "GEAR",
+              "reason": "DAMAGE",
+              "start": "2026-06-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "photo"
+              ],
+              "text": "配件破损需照片。 Damage needs photo."
+            }
+          ],
+          "days": null,
+          "requires": []
+        },
+        "partner": {
+          "age": 3,
+          "allowed": null,
+          "status": "conflict",
+          "vote": "escalate",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": false,
+          "vote": "escalate"
+        },
+        "mode": "rules",
+        "owner": "policy",
+        "issues": [
+          "policy_conflict"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-104"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-105",
+        "order_id": "OD-105",
+        "filed": "2026-07-05",
+        "amount": 9990,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-105",
+        "market": "EU",
+        "category": "HOME",
+        "currency": "EUR",
+        "delivered": "2026-07-02",
+        "paid": 9990,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 9990,
+          "credited": 0,
+          "available": 9990,
+          "requested": 9990,
+          "currency": "EUR",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "missing",
+          "citations": [],
+          "days": null,
+          "requires": []
+        },
+        "partner": {
+          "age": 3,
+          "allowed": null,
+          "status": "missing",
+          "vote": "escalate",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": false,
+          "vote": "escalate"
+        },
+        "mode": "rules",
+        "owner": "policy",
+        "issues": [
+          "policy_missing"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-105"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-106",
+        "order_id": "OD-106",
+        "filed": "2026-06-12",
+        "amount": 15900,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-106",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-06-01",
+        "paid": 15900,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 15900,
+          "credited": 0,
+          "available": 15900,
+          "requested": 15900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H1",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-01-01",
+              "end": "2026-07-01",
+              "days": 7,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后七天内申请。 Damage needs receipt and photo within 7 days."
+            }
+          ],
+          "days": 7,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 11,
+          "allowed": 7,
+          "status": "resolved",
+          "vote": "escalate",
+          "expired": true
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "policy",
+        "issues": [
+          "outside_window"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-106"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-107",
+        "order_id": "OD-107",
+        "filed": "2026-07-07",
+        "amount": 7600,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-107",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-05",
+        "paid": 12000,
+        "credited": 0
+      },
+      "version": 2,
+      "state": "approved",
+      "report": {
+        "finance": {
+          "paid": 12000,
+          "credited": 0,
+          "available": 12000,
+          "requested": 7600,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 2,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-107"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        },
+        {
+          "version": 2,
+          "actor": "LEAD",
+          "action": "approved",
+          "detail": {
+            "version": 1,
+            "decision": "approved",
+            "reason": "verified"
+          }
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-108",
+        "order_id": "OD-107",
+        "filed": "2026-07-08",
+        "amount": 6800,
+        "reason": "DAMAGE",
+        "receipt": true,
+        "photo": true
+      },
+      "order": {
+        "order_id": "OD-107",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-05",
+        "paid": 12000,
+        "credited": 0
+      },
+      "version": 2,
+      "state": "exceptions",
+      "report": {
+        "finance": {
+          "paid": 12000,
+          "credited": 0,
+          "available": 4400,
+          "requested": 6800,
+          "currency": "CNY",
+          "shortfall": 2400,
+          "vote": "escalate"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H2",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "DAMAGE",
+              "start": "2026-07-01",
+              "end": null,
+              "days": 14,
+              "requires": [
+                "receipt",
+                "photo"
+              ],
+              "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+            }
+          ],
+          "days": 14,
+          "requires": [
+            "photo",
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 3,
+          "allowed": 14,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "finance",
+        "issues": [
+          "over_balance"
+        ],
+        "queue": "exceptions"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-107"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        },
+        {
+          "version": 2,
+          "actor": "OPS",
+          "action": "exceptions",
+          "detail": {}
+        }
+      ]
+    },
+    {
+      "case": {
+        "case_id": "RT-109",
+        "order_id": "OD-108",
+        "filed": "2026-07-10",
+        "amount": 9800,
+        "reason": "CHANGE",
+        "receipt": true,
+        "photo": false
+      },
+      "order": {
+        "order_id": "OD-108",
+        "market": "CN",
+        "category": "HOME",
+        "currency": "CNY",
+        "delivered": "2026-07-08",
+        "paid": 9800,
+        "credited": 0
+      },
+      "version": 1,
+      "state": "review",
+      "report": {
+        "finance": {
+          "paid": 9800,
+          "credited": 0,
+          "available": 9800,
+          "requested": 9800,
+          "currency": "CNY",
+          "shortfall": 0,
+          "vote": "pass"
+        },
+        "policy": {
+          "status": "resolved",
+          "citations": [
+            {
+              "ref": "CN-H3",
+              "market": "CN",
+              "category": "HOME",
+              "reason": "CHANGE",
+              "start": "2026-01-01",
+              "end": null,
+              "days": 7,
+              "requires": [
+                "receipt"
+              ],
+              "text": "变更申请需凭证，签收后七天内提交。 Change needs receipt within 7 days."
+            }
+          ],
+          "days": 7,
+          "requires": [
+            "receipt"
+          ]
+        },
+        "partner": {
+          "age": 2,
+          "allowed": 7,
+          "status": "resolved",
+          "vote": "pass",
+          "expired": false
+        },
+        "proof": {
+          "missing": [],
+          "defined": true,
+          "vote": "pass"
+        },
+        "mode": "rules",
+        "owner": "reviewer",
+        "issues": [],
+        "queue": "review"
+      },
+      "events": [
+        {
+          "version": 0,
+          "actor": "IMPORT",
+          "action": "new",
+          "detail": {
+            "order": "OD-108"
+          }
+        },
+        {
+          "version": 1,
+          "actor": "OPS",
+          "action": "review",
+          "detail": {}
+        }
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "order": "OD-101",
+      "currency": "CNY",
+      "paid": 25900,
+      "credited": 4000,
+      "cases": 1,
+      "reserved": 0,
+      "available": 21900,
+      "pending": 23500,
+      "exposure": 1600
+    },
+    {
+      "order": "OD-102",
+      "currency": "CNY",
+      "paid": 14900,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 14900,
+      "available": 0,
+      "pending": 0,
+      "exposure": 0
+    },
+    {
+      "order": "OD-103",
+      "currency": "CNY",
+      "paid": 39900,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 39900,
+      "pending": 32900,
+      "exposure": 0
+    },
+    {
+      "order": "OD-104",
+      "currency": "CNY",
+      "paid": 56200,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 56200,
+      "pending": 45200,
+      "exposure": 0
+    },
+    {
+      "order": "OD-105",
+      "currency": "EUR",
+      "paid": 9990,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 9990,
+      "pending": 9990,
+      "exposure": 0
+    },
+    {
+      "order": "OD-106",
+      "currency": "CNY",
+      "paid": 15900,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 15900,
+      "pending": 15900,
+      "exposure": 0
+    },
+    {
+      "order": "OD-107",
+      "currency": "CNY",
+      "paid": 12000,
+      "credited": 0,
+      "cases": 2,
+      "reserved": 7600,
+      "available": 4400,
+      "pending": 6800,
+      "exposure": 2400
+    },
+    {
+      "order": "OD-108",
+      "currency": "CNY",
+      "paid": 9800,
+      "credited": 0,
+      "cases": 1,
+      "reserved": 0,
+      "available": 9800,
+      "pending": 9800,
+      "exposure": 0
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "ref": "CN-H1",
+    "market": "CN",
+    "category": "HOME",
+    "reason": "DAMAGE",
+    "start": "2026-01-01",
+    "end": "2026-07-01",
+    "days": 7,
+    "requires": [
+      "receipt",
+      "photo"
+    ],
+    "text": "破损退货需凭证和照片，签收后七天内申请。 Damage needs receipt and photo within 7 days."
+  },
+  {
+    "ref": "CN-H2",
+    "market": "CN",
+    "category": "HOME",
+    "reason": "DAMAGE",
+    "start": "2026-07-01",
+    "end": null,
+    "days": 14,
+    "requires": [
+      "receipt",
+      "photo"
+    ],
+    "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+  },
+  {
+    "ref": "CN-H3",
+    "market": "CN",
+    "category": "HOME",
+    "reason": "CHANGE",
+    "start": "2026-01-01",
+    "end": null,
+    "days": 7,
+    "requires": [
+      "receipt"
+    ],
+    "text": "变更申请需凭证，签收后七天内提交。 Change needs receipt within 7 days."
+  },
+  {
+    "ref": "CN-G1",
+    "market": "CN",
+    "category": "GEAR",
+    "reason": "DAMAGE",
+    "start": "2026-01-01",
+    "end": null,
+    "days": 7,
+    "requires": [
+      "receipt"
+    ],
+    "text": "配件破损凭收据。 Damage needs receipt."
+  },
+  {
+    "ref": "CN-G2",
+    "market": "CN",
+    "category": "GEAR",
+    "reason": "DAMAGE",
+    "start": "2026-06-01",
+    "end": null,
+    "days": 14,
+    "requires": [
+      "photo"
+    ],
+    "text": "配件破损需照片。 Damage needs photo."
+  }
+]

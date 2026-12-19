@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ruff_cache/
+*.sqlite*
+*.db*
+.env*
+var/
+exports/
+*.log
+*.key
+*.pem
+*.local
+.coverage
+users*.json
+*.private.json
