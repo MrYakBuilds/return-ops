@@ -1,5 +1,9 @@
 # Return Ops
 
+[**真实模型协作回放 / Qwen3 on Colab**](https://mryakbuilds.github.io/fieldnotes-ai/returns/team.html) · [Method, failures and run files](study/)
+
+为什么三个角色都投了通过，工单仍应拦下？查看 9 张工单的真实模型建议、2 次纠错和 5 次提示词改版。第二套实验中，主控在 16 张新工单上只分对 5 张。我们保留了全部失败记录，没有把模型自动接到审批权限上。
+
 **电商售后 / LangChain 条款检索 / LangGraph 复核**
 [在线工单回放](https://mryakbuilds.github.io/fieldnotes-ai/returns/#desk) · [部署和操作手册](RUNBOOK.md) · [测试](tests/) · [项目时间线](https://mryakbuilds.github.io/fieldnotes-ai/learn/#recent)
 
@@ -49,6 +53,6 @@ flowchart LR
 
 ## Evidence and boundaries
 
-- 26 automated tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence and an actual loopback HTTP round trip. Model tests use injected responses. A live model was not benchmarked.
+- 33 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
 - Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
 - **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).

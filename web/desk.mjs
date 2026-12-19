@@ -298,7 +298,9 @@ function render() {
     metrics.map(([k, v]) => '<div><small>' + k + '</small><strong>' + v + '</strong></div>').join('') +
     '</div><nav>' +
     tabs.map((x, i) => b('tab', i, x, mode === i)).join('') +
-    '</nav>' +
+    '<a href="./team.html">' +
+    t('04 模型实跑 ↗', '04 Model run ↗') +
+    '</a></nav>' +
     pane +
     '<footer><p>' +
     t(

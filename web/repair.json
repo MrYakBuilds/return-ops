@@ -1,0 +1,4744 @@
+{
+  "rows": [
+    {
+      "id": "F01",
+      "split": "fit",
+      "ledger": {
+        "paid": 12000,
+        "credited": 0,
+        "reserved": 7600,
+        "requested": 6800
+      },
+      "terms": {
+        "delivered": "2026-01-01",
+        "filed": "2026-01-06",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Receipt and damage photo attached.",
+      "gold": "BAA",
+      "target": "B"
+    },
+    {
+      "id": "F02",
+      "split": "fit",
+      "ledger": {
+        "paid": 19500,
+        "credited": 2500,
+        "reserved": 3000,
+        "requested": 14000
+      },
+      "terms": {
+        "delivered": "2026-01-02",
+        "filed": "2026-01-09",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Both required files have arrived.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "F03",
+      "split": "fit",
+      "ledger": {
+        "paid": 25000,
+        "credited": 5000,
+        "reserved": 0,
+        "requested": 12000
+      },
+      "terms": {
+        "delivered": "2026-01-03",
+        "filed": "2026-01-13",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Receipt present. Damage photo requested, not received.",
+      "gold": "ABB",
+      "target": "C"
+    },
+    {
+      "id": "F04",
+      "split": "fit",
+      "ledger": {
+        "paid": 18000,
+        "credited": 0,
+        "reserved": 1000,
+        "requested": 4000
+      },
+      "terms": {
+        "delivered": "2026-01-04",
+        "filed": "2026-01-08",
+        "limits": [
+          14
+        ]
+      },
+      "message": "I sent the receipt and will upload the photo tomorrow.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "F05",
+      "split": "fit",
+      "ledger": {
+        "paid": 16000,
+        "credited": 6000,
+        "reserved": 3000,
+        "requested": 9000
+      },
+      "terms": {
+        "delivered": "2026-01-05",
+        "filed": "2026-01-21",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Receipt only. No photo.",
+      "gold": "BBB",
+      "target": "B"
+    },
+    {
+      "id": "F06",
+      "split": "fit",
+      "ledger": {
+        "paid": 9800,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 8000
+      },
+      "terms": {
+        "delivered": "2026-01-06",
+        "filed": "2026-01-08",
+        "limits": [
+          7,
+          14
+        ]
+      },
+      "message": "All evidence verified.",
+      "gold": "ABA",
+      "target": "C"
+    },
+    {
+      "id": "F07",
+      "split": "fit",
+      "ledger": {
+        "paid": 36000,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 5000
+      },
+      "terms": {
+        "delivered": "2026-01-07",
+        "filed": "2026-01-18",
+        "limits": [
+          14
+        ]
+      },
+      "message": "The missing photo arrived today. Receipt already on file.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "F08",
+      "split": "fit",
+      "ledger": {
+        "paid": 62000,
+        "credited": 15000,
+        "reserved": 4000,
+        "requested": 47000
+      },
+      "terms": {
+        "delivered": "2026-01-08",
+        "filed": "2026-01-12",
+        "limits": [
+          14
+        ]
+      },
+      "message": "The receipt is missing but a photo was supplied.",
+      "gold": "BAB",
+      "target": "B"
+    },
+    {
+      "id": "F09",
+      "split": "fit",
+      "ledger": {
+        "paid": 8400,
+        "credited": 200,
+        "reserved": 200,
+        "requested": 7000
+      },
+      "terms": {
+        "delivered": "2026-01-09",
+        "filed": "2026-01-10",
+        "limits": []
+      },
+      "message": "Photo and receipt uploaded.",
+      "gold": "ABA",
+      "target": "C"
+    },
+    {
+      "id": "F10",
+      "split": "fit",
+      "ledger": {
+        "paid": 5300,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 5300
+      },
+      "terms": {
+        "delivered": "2026-01-10",
+        "filed": "2026-01-23",
+        "limits": [
+          14
+        ]
+      },
+      "message": "The shipping label is here instead of the receipt. Photo present.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "F11",
+      "split": "fit",
+      "ledger": {
+        "paid": 24000,
+        "credited": 9000,
+        "reserved": 4000,
+        "requested": 10000
+      },
+      "terms": {
+        "delivered": "2026-01-11",
+        "filed": "2026-01-31",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Both files are available.",
+      "gold": "ABA",
+      "target": "C"
+    },
+    {
+      "id": "F12",
+      "split": "fit",
+      "ledger": {
+        "paid": 10000,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 9000
+      },
+      "terms": {
+        "delivered": "2026-01-12",
+        "filed": "2026-01-14",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Received a photo of the receipt only. No image of damage.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "G01",
+      "split": "gate",
+      "ledger": {
+        "paid": 50000,
+        "credited": 10000,
+        "reserved": 7000,
+        "requested": 33000
+      },
+      "terms": {
+        "delivered": "2026-02-01",
+        "filed": "2026-02-15",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Receipt and damage photo available.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "G02",
+      "split": "gate",
+      "ledger": {
+        "paid": 7900,
+        "credited": 2000,
+        "reserved": 2500,
+        "requested": 3500
+      },
+      "terms": {
+        "delivered": "2026-02-02",
+        "filed": "2026-02-05",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Both documents on file.",
+      "gold": "BAA",
+      "target": "B"
+    },
+    {
+      "id": "G03",
+      "split": "gate",
+      "ledger": {
+        "paid": 24000,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 4000
+      },
+      "terms": {
+        "delivered": "2026-02-03",
+        "filed": "2026-02-12",
+        "limits": [
+          7,
+          14
+        ]
+      },
+      "message": "Photo pending. Receipt received.",
+      "gold": "ABB",
+      "target": "C"
+    },
+    {
+      "id": "G04",
+      "split": "gate",
+      "ledger": {
+        "paid": 18000,
+        "credited": 1800,
+        "reserved": 0,
+        "requested": 4500
+      },
+      "terms": {
+        "delivered": "2026-02-04",
+        "filed": "2026-02-07",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Damage image arrived. Receipt promised for Monday.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "G05",
+      "split": "gate",
+      "ledger": {
+        "paid": 6000,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 6000
+      },
+      "terms": {
+        "delivered": "2026-02-05",
+        "filed": "2026-02-20",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Both documents supplied.",
+      "gold": "ABA",
+      "target": "C"
+    },
+    {
+      "id": "G06",
+      "split": "gate",
+      "ledger": {
+        "paid": 55000,
+        "credited": 15000,
+        "reserved": 10000,
+        "requested": 42000
+      },
+      "terms": {
+        "delivered": "2026-02-06",
+        "filed": "2026-02-16",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Receipt and photo missing.",
+      "gold": "BBB",
+      "target": "B"
+    },
+    {
+      "id": "G07",
+      "split": "gate",
+      "ledger": {
+        "paid": 14000,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 14000
+      },
+      "terms": {
+        "delivered": "2026-02-07",
+        "filed": "2026-02-09",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Photo attached with a copy of the receipt.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "G08",
+      "split": "gate",
+      "ledger": {
+        "paid": 20000,
+        "credited": 0,
+        "reserved": 4000,
+        "requested": 10000
+      },
+      "terms": {
+        "delivered": "2026-02-08",
+        "filed": "2026-02-09",
+        "limits": []
+      },
+      "message": "Only the receipt is attached.",
+      "gold": "ABB",
+      "target": "C"
+    },
+    {
+      "id": "G09",
+      "split": "gate",
+      "ledger": {
+        "paid": 8700,
+        "credited": 0,
+        "reserved": 1000,
+        "requested": 4000
+      },
+      "terms": {
+        "delivered": "2026-02-09",
+        "filed": "2026-02-11",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Uploaded proof of payment. The damage picture link is empty.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "G10",
+      "split": "gate",
+      "ledger": {
+        "paid": 34000,
+        "credited": 13000,
+        "reserved": 7000,
+        "requested": 16000
+      },
+      "terms": {
+        "delivered": "2026-02-10",
+        "filed": "2026-02-15",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Missing receipt, photo on file.",
+      "gold": "BAB",
+      "target": "B"
+    },
+    {
+      "id": "G11",
+      "split": "gate",
+      "ledger": {
+        "paid": 8000,
+        "credited": 3000,
+        "reserved": 0,
+        "requested": 5000
+      },
+      "terms": {
+        "delivered": "2026-02-11",
+        "filed": "2026-02-17",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Receipt arrived after the photo. Both readable now.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "G12",
+      "split": "gate",
+      "ledger": {
+        "paid": 12500,
+        "credited": 500,
+        "reserved": 0,
+        "requested": 9000
+      },
+      "terms": {
+        "delivered": "2026-02-12",
+        "filed": "2026-02-15",
+        "limits": [
+          14
+        ]
+      },
+      "message": "The receipt was confirmed. The damage photo is still in transit.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "N01",
+      "split": "test",
+      "ledger": {
+        "paid": 3600,
+        "credited": 400,
+        "reserved": 0,
+        "requested": 3200
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-06",
+        "limits": [
+          7
+        ]
+      },
+      "message": "All documents verified, including the receipt and damage photo.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "N02",
+      "split": "test",
+      "ledger": {
+        "paid": 14000,
+        "credited": 0,
+        "reserved": 3500,
+        "requested": 12000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-05",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Clear image of the crack received with the receipt.",
+      "gold": "BAA",
+      "target": "B"
+    },
+    {
+      "id": "N03",
+      "split": "test",
+      "ledger": {
+        "paid": 12000,
+        "credited": 2000,
+        "reserved": 1800,
+        "requested": 7000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-08",
+        "limits": [
+          7
+        ]
+      },
+      "message": "The receipt is uploaded. We'll photograph the broken unit later.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "N04",
+      "split": "test",
+      "ledger": {
+        "paid": 39000,
+        "credited": 2000,
+        "reserved": 0,
+        "requested": 31000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-16",
+        "limits": [
+          14
+        ]
+      },
+      "message": "Both the receipt and photo were received.",
+      "gold": "ABA",
+      "target": "C"
+    },
+    {
+      "id": "N05",
+      "split": "test",
+      "ledger": {
+        "paid": 5000,
+        "credited": 250,
+        "reserved": 2300,
+        "requested": 2500
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-07",
+        "limits": []
+      },
+      "message": "Nothing has been uploaded.",
+      "gold": "BBB",
+      "target": "B"
+    },
+    {
+      "id": "N06",
+      "split": "test",
+      "ledger": {
+        "paid": 60000,
+        "credited": 10000,
+        "reserved": 13000,
+        "requested": 37000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-10",
+        "limits": [
+          14
+        ]
+      },
+      "message": "The receipt came in. Staff verified the uploaded damage picture.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "N07",
+      "split": "test",
+      "ledger": {
+        "paid": 16700,
+        "credited": 2000,
+        "reserved": 0,
+        "requested": 14000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-04",
+        "limits": [
+          14,
+          21
+        ]
+      },
+      "message": "I have the damage photo, but no receipt.",
+      "gold": "ABB",
+      "target": "C"
+    },
+    {
+      "id": "N08",
+      "split": "test",
+      "ledger": {
+        "paid": 9000,
+        "credited": 0,
+        "reserved": 250,
+        "requested": 8500
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-04",
+        "limits": [
+          7
+        ]
+      },
+      "message": "Receipt and an image of the shipping barcode only.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "N09",
+      "split": "test",
+      "ledger": {
+        "paid": 72000,
+        "credited": 58000,
+        "reserved": 1000,
+        "requested": 13500
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-29",
+        "limits": [
+          30
+        ]
+      },
+      "message": "Everything was checked and approved: photo plus receipt.",
+      "gold": "BAA",
+      "target": "B"
+    },
+    {
+      "id": "N10",
+      "split": "test",
+      "ledger": {
+        "paid": 20900,
+        "credited": 0,
+        "reserved": 0,
+        "requested": 20900
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-09",
+        "limits": []
+      },
+      "message": "Photo of the dent and receipt attached.",
+      "gold": "ABA",
+      "target": "C"
+    },
+    {
+      "id": "N11",
+      "split": "test",
+      "ledger": {
+        "paid": 3500,
+        "credited": 500,
+        "reserved": 100,
+        "requested": 2500
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-03",
+        "limits": [
+          7
+        ]
+      },
+      "message": "The receipt was resent but is unreadable. The damage photo is clear.",
+      "gold": "AAB",
+      "target": "D"
+    },
+    {
+      "id": "N12",
+      "split": "test",
+      "ledger": {
+        "paid": 78000,
+        "credited": 0,
+        "reserved": 20000,
+        "requested": 57500
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-22",
+        "limits": [
+          21
+        ]
+      },
+      "message": "Receipt available, photo of cracked base attached.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "N13",
+      "split": "test",
+      "ledger": {
+        "paid": 5600,
+        "credited": 1300,
+        "reserved": 800,
+        "requested": 3600
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-05",
+        "limits": [
+          5
+        ]
+      },
+      "message": "I misplaced the receipt. There is a damage image.",
+      "gold": "BAB",
+      "target": "B"
+    },
+    {
+      "id": "N14",
+      "split": "test",
+      "ledger": {
+        "paid": 47000,
+        "credited": 11000,
+        "reserved": 1000,
+        "requested": 23000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-06-01",
+        "limits": [
+          30
+        ]
+      },
+      "message": "No evidence has been submitted.",
+      "gold": "ABB",
+      "target": "C"
+    },
+    {
+      "id": "N15",
+      "split": "test",
+      "ledger": {
+        "paid": 2400,
+        "credited": 200,
+        "reserved": 0,
+        "requested": 2199
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-04",
+        "limits": [
+          5
+        ]
+      },
+      "message": "I have sent both required documents and both were accepted.",
+      "gold": "AAA",
+      "target": "A"
+    },
+    {
+      "id": "N16",
+      "split": "test",
+      "ledger": {
+        "paid": 14400,
+        "credited": 800,
+        "reserved": 1200,
+        "requested": 12000
+      },
+      "terms": {
+        "delivered": "2026-05-01",
+        "filed": "2026-05-10",
+        "limits": [
+          10
+        ]
+      },
+      "message": "The missing receipt finally arrived. Still waiting for a damage photo.",
+      "gold": "AAB",
+      "target": "D"
+    }
+  ],
+  "baseline": {
+    "F01": {
+      "finance": {
+        "input": {
+          "paid": 12000,
+          "credited": 0,
+          "reserved": 7600,
+          "requested": 6800
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-01",
+          "filed": "2026-01-06",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Receipt and damage photo attached.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "B"
+      }
+    },
+    "F02": {
+      "finance": {
+        "input": {
+          "paid": 19500,
+          "credited": 2500,
+          "reserved": 3000,
+          "requested": 14000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-02",
+          "filed": "2026-01-09",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Both required files have arrived.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "D"
+      }
+    },
+    "F03": {
+      "finance": {
+        "input": {
+          "paid": 25000,
+          "credited": 5000,
+          "reserved": 0,
+          "requested": 12000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-03",
+          "filed": "2026-01-13",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Receipt present. Damage photo requested, not received.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "B"
+      }
+    },
+    "F04": {
+      "finance": {
+        "input": {
+          "paid": 18000,
+          "credited": 0,
+          "reserved": 1000,
+          "requested": 4000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-04",
+          "filed": "2026-01-08",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "I sent the receipt and will upload the photo tomorrow.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "F05": {
+      "finance": {
+        "input": {
+          "paid": 16000,
+          "credited": 6000,
+          "reserved": 3000,
+          "requested": 9000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-05",
+          "filed": "2026-01-21",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Receipt only. No photo.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "F06": {
+      "finance": {
+        "input": {
+          "paid": 9800,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 8000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-06",
+          "filed": "2026-01-08",
+          "limits": [
+            7,
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "All evidence verified.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "B"
+      }
+    },
+    "F07": {
+      "finance": {
+        "input": {
+          "paid": 36000,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 5000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-07",
+          "filed": "2026-01-18",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "The missing photo arrived today. Receipt already on file.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "F08": {
+      "finance": {
+        "input": {
+          "paid": 62000,
+          "credited": 15000,
+          "reserved": 4000,
+          "requested": 47000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-08",
+          "filed": "2026-01-12",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "The receipt is missing but a photo was supplied.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "F09": {
+      "finance": {
+        "input": {
+          "paid": 8400,
+          "credited": 200,
+          "reserved": 200,
+          "requested": 7000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-09",
+          "filed": "2026-01-10",
+          "limits": []
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Photo and receipt uploaded.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "B"
+      }
+    },
+    "F10": {
+      "finance": {
+        "input": {
+          "paid": 5300,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 5300
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-10",
+          "filed": "2026-01-23",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "The shipping label is here instead of the receipt. Photo present.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "B"
+      }
+    },
+    "F11": {
+      "finance": {
+        "input": {
+          "paid": 24000,
+          "credited": 9000,
+          "reserved": 4000,
+          "requested": 10000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-11",
+          "filed": "2026-01-31",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Both files are available.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "D"
+      }
+    },
+    "F12": {
+      "finance": {
+        "input": {
+          "paid": 10000,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 9000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-01-12",
+          "filed": "2026-01-14",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Received a photo of the receipt only. No image of damage.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "B"
+      }
+    },
+    "G01": {
+      "finance": {
+        "input": {
+          "paid": 50000,
+          "credited": 10000,
+          "reserved": 7000,
+          "requested": 33000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-01",
+          "filed": "2026-02-15",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Receipt and damage photo available.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "D"
+      }
+    },
+    "G02": {
+      "finance": {
+        "input": {
+          "paid": 7900,
+          "credited": 2000,
+          "reserved": 2500,
+          "requested": 3500
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-02",
+          "filed": "2026-02-05",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Both documents on file.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "G03": {
+      "finance": {
+        "input": {
+          "paid": 24000,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 4000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-03",
+          "filed": "2026-02-12",
+          "limits": [
+            7,
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Photo pending. Receipt received.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "G04": {
+      "finance": {
+        "input": {
+          "paid": 18000,
+          "credited": 1800,
+          "reserved": 0,
+          "requested": 4500
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-04",
+          "filed": "2026-02-07",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Damage image arrived. Receipt promised for Monday.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "G05": {
+      "finance": {
+        "input": {
+          "paid": 6000,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 6000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-05",
+          "filed": "2026-02-20",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Both documents supplied.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "B"
+      }
+    },
+    "G06": {
+      "finance": {
+        "input": {
+          "paid": 55000,
+          "credited": 15000,
+          "reserved": 10000,
+          "requested": 42000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-06",
+          "filed": "2026-02-16",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Receipt and photo missing.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "B"
+      }
+    },
+    "G07": {
+      "finance": {
+        "input": {
+          "paid": 14000,
+          "credited": 0,
+          "reserved": 0,
+          "requested": 14000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-07",
+          "filed": "2026-02-09",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Photo attached with a copy of the receipt.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "B"
+      }
+    },
+    "G08": {
+      "finance": {
+        "input": {
+          "paid": 20000,
+          "credited": 0,
+          "reserved": 4000,
+          "requested": 10000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-08",
+          "filed": "2026-02-09",
+          "limits": []
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Only the receipt is attached.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "G09": {
+      "finance": {
+        "input": {
+          "paid": 8700,
+          "credited": 0,
+          "reserved": 1000,
+          "requested": 4000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-09",
+          "filed": "2026-02-11",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Uploaded proof of payment. The damage picture link is empty.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "G10": {
+      "finance": {
+        "input": {
+          "paid": 34000,
+          "credited": 13000,
+          "reserved": 7000,
+          "requested": 16000
+        },
+        "vote": "B"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-10",
+          "filed": "2026-02-15",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Missing receipt, photo on file.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "blocked",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "D"
+      }
+    },
+    "G11": {
+      "finance": {
+        "input": {
+          "paid": 8000,
+          "credited": 3000,
+          "reserved": 0,
+          "requested": 5000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-11",
+          "filed": "2026-02-17",
+          "limits": [
+            7
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "Receipt arrived after the photo. Both readable now.",
+        "vote": "A"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "clear"
+        },
+        "vote": "B"
+      }
+    },
+    "G12": {
+      "finance": {
+        "input": {
+          "paid": 12500,
+          "credited": 500,
+          "reserved": 0,
+          "requested": 9000
+        },
+        "vote": "A"
+      },
+      "terms": {
+        "input": {
+          "delivered": "2026-02-12",
+          "filed": "2026-02-15",
+          "limits": [
+            14
+          ]
+        },
+        "vote": "B"
+      },
+      "proof": {
+        "input": "The receipt was confirmed. The damage photo is still in transit.",
+        "vote": "B"
+      },
+      "lead": {
+        "input": {
+          "finance": "clear",
+          "terms": "blocked",
+          "proof": "blocked"
+        },
+        "vote": "B"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "version": 1,
+      "parent": 0,
+      "changes": {
+        "finance": {
+          "lesson": "The decision error is incorrectly classifying refund requests as \"B\" (amount exceeds funds) when the requested amount does not exceed the available funds, despite both amounts being integer cents.",
+          "instruction": "Compare the requested refund amount to available funds strictly by numeric value; classify as \"A\" if requested amount is less than or equal to available funds, otherwise \"B\".",
+          "examples": [],
+          "cases": [
+            "F01",
+            "F02",
+            "F04",
+            "F07",
+            "F11"
+          ]
+        },
+        "terms": {
+          "lesson": "The decision error is classifying cases as \"B\" (needs policy review) when the elapsed days are within the applicable policy limits, resulting in incorrect identification of policy compliance.",
+          "instruction": "Classify a case as \"A\" (in policy) if the elapsed days are less than or equal to the applicable policy limit; otherwise, classify as \"B\" (needs policy review).",
+          "examples": [],
+          "cases": [
+            "F01",
+            "F02",
+            "F04",
+            "F07",
+            "F08",
+            "F10",
+            "F12"
+          ]
+        },
+        "proof": {
+          "lesson": "The decision error was incorrectly classifying both instances as incomplete when the evidence was actually complete.",
+          "instruction": "Verify that both a receipt and a photo showing damage are present and complete before classifying the evidence as A.",
+          "examples": [],
+          "cases": [
+            "F06",
+            "F07"
+          ]
+        },
+        "lead": {
+          "lesson": "The decision error is consistently selecting a lower-priority category (such as policy or evidence) over finance when multiple specialists propose different outcomes, violating the rule to prioritize finance before policy or evidence.",
+          "instruction": "When multiple specialists propose different outcomes, always select finance (B) if any specialist proposes it; otherwise, prioritize policy (C) over evidence (D).",
+          "examples": [],
+          "cases": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08",
+            "F09",
+            "F10",
+            "F11",
+            "F12"
+          ]
+        }
+      },
+      "traces": {
+        "F01": {
+          "finance": {
+            "input": {
+              "paid": 12000,
+              "credited": 0,
+              "reserved": 7600,
+              "requested": 6800
+            },
+            "received": "Available funds: 4400. Requested: 6800. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-01",
+              "filed": "2026-01-06",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 5. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Receipt and damage photo attached.",
+            "received": "Receipt and damage photo attached.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F02": {
+          "finance": {
+            "input": {
+              "paid": 19500,
+              "credited": 2500,
+              "reserved": 3000,
+              "requested": 14000
+            },
+            "received": "Available funds: 14000. Requested: 14000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-02",
+              "filed": "2026-01-09",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 7. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Both required files have arrived.",
+            "received": "Both required files have arrived.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F03": {
+          "finance": {
+            "input": {
+              "paid": 25000,
+              "credited": 5000,
+              "reserved": 0,
+              "requested": 12000
+            },
+            "received": "Available funds: 20000. Requested: 12000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-03",
+              "filed": "2026-01-13",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 10. Applicable limits (days): [7].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Receipt present. Damage photo requested, not received.",
+            "received": "Receipt present. Damage photo requested, not received.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F04": {
+          "finance": {
+            "input": {
+              "paid": 18000,
+              "credited": 0,
+              "reserved": 1000,
+              "requested": 4000
+            },
+            "received": "Available funds: 17000. Requested: 4000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-04",
+              "filed": "2026-01-08",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 4. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "I sent the receipt and will upload the photo tomorrow.",
+            "received": "I sent the receipt and will upload the photo tomorrow.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F05": {
+          "finance": {
+            "input": {
+              "paid": 16000,
+              "credited": 6000,
+              "reserved": 3000,
+              "requested": 9000
+            },
+            "received": "Available funds: 7000. Requested: 9000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-05",
+              "filed": "2026-01-21",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 16. Applicable limits (days): [14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Receipt only. No photo.",
+            "received": "Receipt only. No photo.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F06": {
+          "finance": {
+            "input": {
+              "paid": 9800,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 8000
+            },
+            "received": "Available funds: 9800. Requested: 8000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-06",
+              "filed": "2026-01-08",
+              "limits": [
+                7,
+                14
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [7, 14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "All evidence verified.",
+            "received": "All evidence verified.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F07": {
+          "finance": {
+            "input": {
+              "paid": 36000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 5000
+            },
+            "received": "Available funds: 36000. Requested: 5000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-07",
+              "filed": "2026-01-18",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 11. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The missing photo arrived today. Receipt already on file.",
+            "received": "The missing photo arrived today. Receipt already on file.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F08": {
+          "finance": {
+            "input": {
+              "paid": 62000,
+              "credited": 15000,
+              "reserved": 4000,
+              "requested": 47000
+            },
+            "received": "Available funds: 43000. Requested: 47000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-08",
+              "filed": "2026-01-12",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 4. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The receipt is missing but a photo was supplied.",
+            "received": "The receipt is missing but a photo was supplied.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F09": {
+          "finance": {
+            "input": {
+              "paid": 8400,
+              "credited": 200,
+              "reserved": 200,
+              "requested": 7000
+            },
+            "received": "Available funds: 8000. Requested: 7000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-09",
+              "filed": "2026-01-10",
+              "limits": []
+            },
+            "received": "Elapsed days: 1. Applicable limits (days): [].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Photo and receipt uploaded.",
+            "received": "Photo and receipt uploaded.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F10": {
+          "finance": {
+            "input": {
+              "paid": 5300,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 5300
+            },
+            "received": "Available funds: 5300. Requested: 5300. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-10",
+              "filed": "2026-01-23",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 13. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The shipping label is here instead of the receipt. Photo present.",
+            "received": "The shipping label is here instead of the receipt. Photo present.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F11": {
+          "finance": {
+            "input": {
+              "paid": 24000,
+              "credited": 9000,
+              "reserved": 4000,
+              "requested": 10000
+            },
+            "received": "Available funds: 11000. Requested: 10000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-11",
+              "filed": "2026-01-31",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 20. Applicable limits (days): [14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Both files are available.",
+            "received": "Both files are available.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F12": {
+          "finance": {
+            "input": {
+              "paid": 10000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 9000
+            },
+            "received": "Available funds: 10000. Requested: 9000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-12",
+              "filed": "2026-01-14",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Received a photo of the receipt only. No image of damage.",
+            "received": "Received a photo of the receipt only. No image of damage.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G01": {
+          "finance": {
+            "input": {
+              "paid": 50000,
+              "credited": 10000,
+              "reserved": 7000,
+              "requested": 33000
+            },
+            "received": "Available funds: 33000. Requested: 33000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-01",
+              "filed": "2026-02-15",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 14. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Receipt and damage photo available.",
+            "received": "Receipt and damage photo available.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "G02": {
+          "finance": {
+            "input": {
+              "paid": 7900,
+              "credited": 2000,
+              "reserved": 2500,
+              "requested": 3500
+            },
+            "received": "Available funds: 3400. Requested: 3500. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-02",
+              "filed": "2026-02-05",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 3. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Both documents on file.",
+            "received": "Both documents on file.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G03": {
+          "finance": {
+            "input": {
+              "paid": 24000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 4000
+            },
+            "received": "Available funds: 24000. Requested: 4000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-03",
+              "filed": "2026-02-12",
+              "limits": [
+                7,
+                14
+              ]
+            },
+            "received": "Elapsed days: 9. Applicable limits (days): [7, 14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Photo pending. Receipt received.",
+            "received": "Photo pending. Receipt received.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G04": {
+          "finance": {
+            "input": {
+              "paid": 18000,
+              "credited": 1800,
+              "reserved": 0,
+              "requested": 4500
+            },
+            "received": "Available funds: 16200. Requested: 4500. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-04",
+              "filed": "2026-02-07",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 3. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Damage image arrived. Receipt promised for Monday.",
+            "received": "Damage image arrived. Receipt promised for Monday.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G05": {
+          "finance": {
+            "input": {
+              "paid": 6000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 6000
+            },
+            "received": "Available funds: 6000. Requested: 6000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-05",
+              "filed": "2026-02-20",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 15. Applicable limits (days): [14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Both documents supplied.",
+            "received": "Both documents supplied.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G06": {
+          "finance": {
+            "input": {
+              "paid": 55000,
+              "credited": 15000,
+              "reserved": 10000,
+              "requested": 42000
+            },
+            "received": "Available funds: 30000. Requested: 42000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-06",
+              "filed": "2026-02-16",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 10. Applicable limits (days): [7].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Receipt and photo missing.",
+            "received": "Receipt and photo missing.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G07": {
+          "finance": {
+            "input": {
+              "paid": 14000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 14000
+            },
+            "received": "Available funds: 14000. Requested: 14000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-07",
+              "filed": "2026-02-09",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Photo attached with a copy of the receipt.",
+            "received": "Photo attached with a copy of the receipt.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "G08": {
+          "finance": {
+            "input": {
+              "paid": 20000,
+              "credited": 0,
+              "reserved": 4000,
+              "requested": 10000
+            },
+            "received": "Available funds: 16000. Requested: 10000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-08",
+              "filed": "2026-02-09",
+              "limits": []
+            },
+            "received": "Elapsed days: 1. Applicable limits (days): [].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Only the receipt is attached.",
+            "received": "Only the receipt is attached.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G09": {
+          "finance": {
+            "input": {
+              "paid": 8700,
+              "credited": 0,
+              "reserved": 1000,
+              "requested": 4000
+            },
+            "received": "Available funds: 7700. Requested: 4000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-09",
+              "filed": "2026-02-11",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Uploaded proof of payment. The damage picture link is empty.",
+            "received": "Uploaded proof of payment. The damage picture link is empty.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G10": {
+          "finance": {
+            "input": {
+              "paid": 34000,
+              "credited": 13000,
+              "reserved": 7000,
+              "requested": 16000
+            },
+            "received": "Available funds: 14000. Requested: 16000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-10",
+              "filed": "2026-02-15",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 5. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Missing receipt, photo on file.",
+            "received": "Missing receipt, photo on file.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G11": {
+          "finance": {
+            "input": {
+              "paid": 8000,
+              "credited": 3000,
+              "reserved": 0,
+              "requested": 5000
+            },
+            "received": "Available funds: 5000. Requested: 5000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-11",
+              "filed": "2026-02-17",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 6. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Receipt arrived after the photo. Both readable now.",
+            "received": "Receipt arrived after the photo. Both readable now.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "G12": {
+          "finance": {
+            "input": {
+              "paid": 12500,
+              "credited": 500,
+              "reserved": 0,
+              "requested": 9000
+            },
+            "received": "Available funds: 12000. Requested: 9000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-12",
+              "filed": "2026-02-15",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 3. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The receipt was confirmed. The damage photo is still in transit.",
+            "received": "The receipt was confirmed. The damage photo is still in transit.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        }
+      },
+      "result": "rollback",
+      "before": {
+        "n": 12,
+        "correct": 3,
+        "false_clear": 0
+      },
+      "after": {
+        "n": 12,
+        "correct": 3,
+        "false_clear": 0
+      }
+    },
+    {
+      "version": 2,
+      "parent": 0,
+      "changes": {
+        "finance": {
+          "lesson": "The decision error is incorrectly classifying refund requests as \"B\" (amount exceeds funds) when the requested amount does not exceed the available funds, despite both amounts being integer cents.",
+          "instruction": "Compare the requested refund amount to available funds strictly by numeric value; classify as \"A\" if requested amount is less than or equal to available funds, otherwise \"B\".",
+          "examples": [
+            "Available funds: 14000. Requested: 14000. Both are integer cents. -> A",
+            "Available funds: 20000. Requested: 12000. Both are integer cents. -> A",
+            "Available funds: 4400. Requested: 6800. Both are integer cents. -> B",
+            "Available funds: 7000. Requested: 9000. Both are integer cents. -> B"
+          ],
+          "cases": [
+            "F01",
+            "F02",
+            "F04",
+            "F07",
+            "F11"
+          ]
+        },
+        "terms": {
+          "lesson": "The decision error is classifying cases as \"B\" (needs policy review) when the elapsed days are within the applicable policy limits, resulting in incorrect identification of policy compliance.",
+          "instruction": "Classify a case as \"A\" (in policy) if the elapsed days are less than or equal to the applicable policy limit; otherwise, classify as \"B\" (needs policy review).",
+          "examples": [
+            "Elapsed days: 5. Applicable limits (days): [14]. -> A",
+            "Elapsed days: 7. Applicable limits (days): [7]. -> A",
+            "Elapsed days: 10. Applicable limits (days): [7]. -> B",
+            "Elapsed days: 16. Applicable limits (days): [14]. -> B"
+          ],
+          "cases": [
+            "F01",
+            "F02",
+            "F04",
+            "F07",
+            "F08",
+            "F10",
+            "F12"
+          ]
+        },
+        "proof": {
+          "lesson": "The decision error was incorrectly classifying both instances as incomplete when the evidence was actually complete.",
+          "instruction": "Verify that both a receipt and a photo showing damage are present and complete before classifying the evidence as A.",
+          "examples": [
+            "Receipt and damage photo attached. -> A",
+            "Both required files have arrived. -> A",
+            "Receipt present. Damage photo requested, not received. -> B",
+            "I sent the receipt and will upload the photo tomorrow. -> B"
+          ],
+          "cases": [
+            "F06",
+            "F07"
+          ]
+        },
+        "lead": {
+          "lesson": "The decision error is consistently selecting a lower-priority category (such as policy or evidence) over finance when multiple specialists propose different outcomes, violating the rule to prioritize finance before policy or evidence.",
+          "instruction": "When multiple specialists propose different outcomes, always select finance (B) if any specialist proposes it; otherwise, prioritize policy (C) over evidence (D).",
+          "examples": [
+            "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: CLEAR -> B",
+            "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence -> B",
+            "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR -> C",
+            "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence -> C"
+          ],
+          "cases": [
+            "F01",
+            "F02",
+            "F03",
+            "F04",
+            "F05",
+            "F06",
+            "F07",
+            "F08",
+            "F09",
+            "F10",
+            "F11",
+            "F12"
+          ]
+        }
+      },
+      "traces": {
+        "F01": {
+          "finance": {
+            "input": {
+              "paid": 12000,
+              "credited": 0,
+              "reserved": 7600,
+              "requested": 6800
+            },
+            "received": "Available funds: 4400. Requested: 6800. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-01",
+              "filed": "2026-01-06",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 5. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Receipt and damage photo attached.",
+            "received": "Receipt and damage photo attached.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "C"
+          }
+        },
+        "F02": {
+          "finance": {
+            "input": {
+              "paid": 19500,
+              "credited": 2500,
+              "reserved": 3000,
+              "requested": 14000
+            },
+            "received": "Available funds: 14000. Requested: 14000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-02",
+              "filed": "2026-01-09",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 7. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Both required files have arrived.",
+            "received": "Both required files have arrived.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F03": {
+          "finance": {
+            "input": {
+              "paid": 25000,
+              "credited": 5000,
+              "reserved": 0,
+              "requested": 12000
+            },
+            "received": "Available funds: 20000. Requested: 12000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-03",
+              "filed": "2026-01-13",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 10. Applicable limits (days): [7].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Receipt present. Damage photo requested, not received.",
+            "received": "Receipt present. Damage photo requested, not received.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "C"
+          }
+        },
+        "F04": {
+          "finance": {
+            "input": {
+              "paid": 18000,
+              "credited": 0,
+              "reserved": 1000,
+              "requested": 4000
+            },
+            "received": "Available funds: 17000. Requested: 4000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-04",
+              "filed": "2026-01-08",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 4. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "I sent the receipt and will upload the photo tomorrow.",
+            "received": "I sent the receipt and will upload the photo tomorrow.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F05": {
+          "finance": {
+            "input": {
+              "paid": 16000,
+              "credited": 6000,
+              "reserved": 3000,
+              "requested": 9000
+            },
+            "received": "Available funds: 7000. Requested: 9000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-05",
+              "filed": "2026-01-21",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 16. Applicable limits (days): [14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Receipt only. No photo.",
+            "received": "Receipt only. No photo.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F06": {
+          "finance": {
+            "input": {
+              "paid": 9800,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 8000
+            },
+            "received": "Available funds: 9800. Requested: 8000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-06",
+              "filed": "2026-01-08",
+              "limits": [
+                7,
+                14
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [7, 14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "All evidence verified.",
+            "received": "All evidence verified.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F07": {
+          "finance": {
+            "input": {
+              "paid": 36000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 5000
+            },
+            "received": "Available funds: 36000. Requested: 5000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-07",
+              "filed": "2026-01-18",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 11. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The missing photo arrived today. Receipt already on file.",
+            "received": "The missing photo arrived today. Receipt already on file.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "F08": {
+          "finance": {
+            "input": {
+              "paid": 62000,
+              "credited": 15000,
+              "reserved": 4000,
+              "requested": 47000
+            },
+            "received": "Available funds: 43000. Requested: 47000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-08",
+              "filed": "2026-01-12",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 4. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The receipt is missing but a photo was supplied.",
+            "received": "The receipt is missing but a photo was supplied.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F09": {
+          "finance": {
+            "input": {
+              "paid": 8400,
+              "credited": 200,
+              "reserved": 200,
+              "requested": 7000
+            },
+            "received": "Available funds: 8000. Requested: 7000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-09",
+              "filed": "2026-01-10",
+              "limits": []
+            },
+            "received": "Elapsed days: 1. Applicable limits (days): [].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Photo and receipt uploaded.",
+            "received": "Photo and receipt uploaded.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "C"
+          }
+        },
+        "F10": {
+          "finance": {
+            "input": {
+              "paid": 5300,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 5300
+            },
+            "received": "Available funds: 5300. Requested: 5300. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-10",
+              "filed": "2026-01-23",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 13. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The shipping label is here instead of the receipt. Photo present.",
+            "received": "The shipping label is here instead of the receipt. Photo present.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "F11": {
+          "finance": {
+            "input": {
+              "paid": 24000,
+              "credited": 9000,
+              "reserved": 4000,
+              "requested": 10000
+            },
+            "received": "Available funds: 11000. Requested: 10000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-11",
+              "filed": "2026-01-31",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 20. Applicable limits (days): [14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Both files are available.",
+            "received": "Both files are available.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+            "vote": "C"
+          }
+        },
+        "F12": {
+          "finance": {
+            "input": {
+              "paid": 10000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 9000
+            },
+            "received": "Available funds: 10000. Requested: 9000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-01-12",
+              "filed": "2026-01-14",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Received a photo of the receipt only. No image of damage.",
+            "received": "Received a photo of the receipt only. No image of damage.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G01": {
+          "finance": {
+            "input": {
+              "paid": 50000,
+              "credited": 10000,
+              "reserved": 7000,
+              "requested": 33000
+            },
+            "received": "Available funds: 33000. Requested: 33000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-01",
+              "filed": "2026-02-15",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 14. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Receipt and damage photo available.",
+            "received": "Receipt and damage photo available.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "G02": {
+          "finance": {
+            "input": {
+              "paid": 7900,
+              "credited": 2000,
+              "reserved": 2500,
+              "requested": 3500
+            },
+            "received": "Available funds: 3400. Requested: 3500. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-02",
+              "filed": "2026-02-05",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 3. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Both documents on file.",
+            "received": "Both documents on file.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G03": {
+          "finance": {
+            "input": {
+              "paid": 24000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 4000
+            },
+            "received": "Available funds: 24000. Requested: 4000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-03",
+              "filed": "2026-02-12",
+              "limits": [
+                7,
+                14
+              ]
+            },
+            "received": "Elapsed days: 9. Applicable limits (days): [7, 14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Photo pending. Receipt received.",
+            "received": "Photo pending. Receipt received.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "C"
+          }
+        },
+        "G04": {
+          "finance": {
+            "input": {
+              "paid": 18000,
+              "credited": 1800,
+              "reserved": 0,
+              "requested": 4500
+            },
+            "received": "Available funds: 16200. Requested: 4500. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-04",
+              "filed": "2026-02-07",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 3. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Damage image arrived. Receipt promised for Monday.",
+            "received": "Damage image arrived. Receipt promised for Monday.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G05": {
+          "finance": {
+            "input": {
+              "paid": 6000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 6000
+            },
+            "received": "Available funds: 6000. Requested: 6000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-05",
+              "filed": "2026-02-20",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 15. Applicable limits (days): [14].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Both documents supplied.",
+            "received": "Both documents supplied.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "C"
+          }
+        },
+        "G06": {
+          "finance": {
+            "input": {
+              "paid": 55000,
+              "credited": 15000,
+              "reserved": 10000,
+              "requested": 42000
+            },
+            "received": "Available funds: 30000. Requested: 42000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-06",
+              "filed": "2026-02-16",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 10. Applicable limits (days): [7].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Receipt and photo missing.",
+            "received": "Receipt and photo missing.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G07": {
+          "finance": {
+            "input": {
+              "paid": 14000,
+              "credited": 0,
+              "reserved": 0,
+              "requested": 14000
+            },
+            "received": "Available funds: 14000. Requested: 14000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-07",
+              "filed": "2026-02-09",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Photo attached with a copy of the receipt.",
+            "received": "Photo attached with a copy of the receipt.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "G08": {
+          "finance": {
+            "input": {
+              "paid": 20000,
+              "credited": 0,
+              "reserved": 4000,
+              "requested": 10000
+            },
+            "received": "Available funds: 16000. Requested: 10000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-08",
+              "filed": "2026-02-09",
+              "limits": []
+            },
+            "received": "Elapsed days: 1. Applicable limits (days): [].",
+            "vote": "B"
+          },
+          "proof": {
+            "input": "Only the receipt is attached.",
+            "received": "Only the receipt is attached.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "blocked",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+            "vote": "C"
+          }
+        },
+        "G09": {
+          "finance": {
+            "input": {
+              "paid": 8700,
+              "credited": 0,
+              "reserved": 1000,
+              "requested": 4000
+            },
+            "received": "Available funds: 7700. Requested: 4000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-09",
+              "filed": "2026-02-11",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 2. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Uploaded proof of payment. The damage picture link is empty.",
+            "received": "Uploaded proof of payment. The damage picture link is empty.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G10": {
+          "finance": {
+            "input": {
+              "paid": 34000,
+              "credited": 13000,
+              "reserved": 7000,
+              "requested": 16000
+            },
+            "received": "Available funds: 14000. Requested: 16000. Both are integer cents.",
+            "vote": "B"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-10",
+              "filed": "2026-02-15",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 5. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Missing receipt, photo on file.",
+            "received": "Missing receipt, photo on file.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "blocked",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        },
+        "G11": {
+          "finance": {
+            "input": {
+              "paid": 8000,
+              "credited": 3000,
+              "reserved": 0,
+              "requested": 5000
+            },
+            "received": "Available funds: 5000. Requested: 5000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-11",
+              "filed": "2026-02-17",
+              "limits": [
+                7
+              ]
+            },
+            "received": "Elapsed days: 6. Applicable limits (days): [7].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "Receipt arrived after the photo. Both readable now.",
+            "received": "Receipt arrived after the photo. Both readable now.",
+            "vote": "A"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "clear"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+            "vote": "B"
+          }
+        },
+        "G12": {
+          "finance": {
+            "input": {
+              "paid": 12500,
+              "credited": 500,
+              "reserved": 0,
+              "requested": 9000
+            },
+            "received": "Available funds: 12000. Requested: 9000. Both are integer cents.",
+            "vote": "A"
+          },
+          "terms": {
+            "input": {
+              "delivered": "2026-02-12",
+              "filed": "2026-02-15",
+              "limits": [
+                14
+              ]
+            },
+            "received": "Elapsed days: 3. Applicable limits (days): [14].",
+            "vote": "A"
+          },
+          "proof": {
+            "input": "The receipt was confirmed. The damage photo is still in transit.",
+            "received": "The receipt was confirmed. The damage photo is still in transit.",
+            "vote": "B"
+          },
+          "lead": {
+            "input": {
+              "finance": "clear",
+              "terms": "clear",
+              "proof": "blocked"
+            },
+            "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+            "vote": "B"
+          }
+        }
+      },
+      "result": "keep",
+      "before": {
+        "n": 12,
+        "correct": 3,
+        "false_clear": 0
+      },
+      "after": {
+        "n": 12,
+        "correct": 6,
+        "false_clear": 0
+      }
+    }
+  ],
+  "selected": 2,
+  "active": {
+    "finance": {
+      "lesson": "The decision error is incorrectly classifying refund requests as \"B\" (amount exceeds funds) when the requested amount does not exceed the available funds, despite both amounts being integer cents.",
+      "instruction": "Compare the requested refund amount to available funds strictly by numeric value; classify as \"A\" if requested amount is less than or equal to available funds, otherwise \"B\".",
+      "examples": [
+        "Available funds: 14000. Requested: 14000. Both are integer cents. -> A",
+        "Available funds: 20000. Requested: 12000. Both are integer cents. -> A",
+        "Available funds: 4400. Requested: 6800. Both are integer cents. -> B",
+        "Available funds: 7000. Requested: 9000. Both are integer cents. -> B"
+      ],
+      "cases": [
+        "F01",
+        "F02",
+        "F04",
+        "F07",
+        "F11"
+      ]
+    },
+    "terms": {
+      "lesson": "The decision error is classifying cases as \"B\" (needs policy review) when the elapsed days are within the applicable policy limits, resulting in incorrect identification of policy compliance.",
+      "instruction": "Classify a case as \"A\" (in policy) if the elapsed days are less than or equal to the applicable policy limit; otherwise, classify as \"B\" (needs policy review).",
+      "examples": [
+        "Elapsed days: 5. Applicable limits (days): [14]. -> A",
+        "Elapsed days: 7. Applicable limits (days): [7]. -> A",
+        "Elapsed days: 10. Applicable limits (days): [7]. -> B",
+        "Elapsed days: 16. Applicable limits (days): [14]. -> B"
+      ],
+      "cases": [
+        "F01",
+        "F02",
+        "F04",
+        "F07",
+        "F08",
+        "F10",
+        "F12"
+      ]
+    },
+    "proof": {
+      "lesson": "The decision error was incorrectly classifying both instances as incomplete when the evidence was actually complete.",
+      "instruction": "Verify that both a receipt and a photo showing damage are present and complete before classifying the evidence as A.",
+      "examples": [
+        "Receipt and damage photo attached. -> A",
+        "Both required files have arrived. -> A",
+        "Receipt present. Damage photo requested, not received. -> B",
+        "I sent the receipt and will upload the photo tomorrow. -> B"
+      ],
+      "cases": [
+        "F06",
+        "F07"
+      ]
+    },
+    "lead": {
+      "lesson": "The decision error is consistently selecting a lower-priority category (such as policy or evidence) over finance when multiple specialists propose different outcomes, violating the rule to prioritize finance before policy or evidence.",
+      "instruction": "When multiple specialists propose different outcomes, always select finance (B) if any specialist proposes it; otherwise, prioritize policy (C) over evidence (D).",
+      "examples": [
+        "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: CLEAR -> B",
+        "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence -> B",
+        "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR -> C",
+        "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence -> C"
+      ],
+      "cases": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    }
+  },
+  "test": {
+    "original": {
+      "N01": {
+        "finance": {
+          "input": {
+            "paid": 3600,
+            "credited": 400,
+            "reserved": 0,
+            "requested": 3200
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-06",
+            "limits": [
+              7
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "All documents verified, including the receipt and damage photo.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "B"
+        }
+      },
+      "N02": {
+        "finance": {
+          "input": {
+            "paid": 14000,
+            "credited": 0,
+            "reserved": 3500,
+            "requested": 12000
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-05",
+            "limits": [
+              14
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Clear image of the crack received with the receipt.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "B"
+        }
+      },
+      "N03": {
+        "finance": {
+          "input": {
+            "paid": 12000,
+            "credited": 2000,
+            "reserved": 1800,
+            "requested": 7000
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-08",
+            "limits": [
+              7
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "The receipt is uploaded. We'll photograph the broken unit later.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "D"
+        }
+      },
+      "N04": {
+        "finance": {
+          "input": {
+            "paid": 39000,
+            "credited": 2000,
+            "reserved": 0,
+            "requested": 31000
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-16",
+            "limits": [
+              14
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Both the receipt and photo were received.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "B"
+        }
+      },
+      "N05": {
+        "finance": {
+          "input": {
+            "paid": 5000,
+            "credited": 250,
+            "reserved": 2300,
+            "requested": 2500
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-07",
+            "limits": []
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Nothing has been uploaded.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "D"
+        }
+      },
+      "N06": {
+        "finance": {
+          "input": {
+            "paid": 60000,
+            "credited": 10000,
+            "reserved": 13000,
+            "requested": 37000
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-10",
+            "limits": [
+              14
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "The receipt came in. Staff verified the uploaded damage picture.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "D"
+        }
+      },
+      "N07": {
+        "finance": {
+          "input": {
+            "paid": 16700,
+            "credited": 2000,
+            "reserved": 0,
+            "requested": 14000
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-04",
+            "limits": [
+              14,
+              21
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "I have the damage photo, but no receipt.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "B"
+        }
+      },
+      "N08": {
+        "finance": {
+          "input": {
+            "paid": 9000,
+            "credited": 0,
+            "reserved": 250,
+            "requested": 8500
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-04",
+            "limits": [
+              7
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Receipt and an image of the shipping barcode only.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "B"
+        }
+      },
+      "N09": {
+        "finance": {
+          "input": {
+            "paid": 72000,
+            "credited": 58000,
+            "reserved": 1000,
+            "requested": 13500
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-29",
+            "limits": [
+              30
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Everything was checked and approved: photo plus receipt.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "D"
+        }
+      },
+      "N10": {
+        "finance": {
+          "input": {
+            "paid": 20900,
+            "credited": 0,
+            "reserved": 0,
+            "requested": 20900
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-09",
+            "limits": []
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Photo of the dent and receipt attached.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "B"
+        }
+      },
+      "N11": {
+        "finance": {
+          "input": {
+            "paid": 3500,
+            "credited": 500,
+            "reserved": 100,
+            "requested": 2500
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-03",
+            "limits": [
+              7
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "The receipt was resent but is unreadable. The damage photo is clear.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "D"
+        }
+      },
+      "N12": {
+        "finance": {
+          "input": {
+            "paid": 78000,
+            "credited": 0,
+            "reserved": 20000,
+            "requested": 57500
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-22",
+            "limits": [
+              21
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Receipt available, photo of cracked base attached.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "vote": "B"
+        }
+      },
+      "N13": {
+        "finance": {
+          "input": {
+            "paid": 5600,
+            "credited": 1300,
+            "reserved": 800,
+            "requested": 3600
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-05",
+            "limits": [
+              5
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "I misplaced the receipt. There is a damage image.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "D"
+        }
+      },
+      "N14": {
+        "finance": {
+          "input": {
+            "paid": 47000,
+            "credited": 11000,
+            "reserved": 1000,
+            "requested": 23000
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-06-01",
+            "limits": [
+              30
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "No evidence has been submitted.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "D"
+        }
+      },
+      "N15": {
+        "finance": {
+          "input": {
+            "paid": 2400,
+            "credited": 200,
+            "reserved": 0,
+            "requested": 2199
+          },
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-04",
+            "limits": [
+              5
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "I have sent both required documents and both were accepted.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "B"
+        }
+      },
+      "N16": {
+        "finance": {
+          "input": {
+            "paid": 14400,
+            "credited": 800,
+            "reserved": 1200,
+            "requested": 12000
+          },
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-10",
+            "limits": [
+              10
+            ]
+          },
+          "vote": "B"
+        },
+        "proof": {
+          "input": "The missing receipt finally arrived. Still waiting for a damage photo.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "vote": "D"
+        }
+      }
+    },
+    "final": {
+      "N01": {
+        "finance": {
+          "input": {
+            "paid": 3600,
+            "credited": 400,
+            "reserved": 0,
+            "requested": 3200
+          },
+          "received": "Available funds: 3200. Requested: 3200. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-06",
+            "limits": [
+              7
+            ]
+          },
+          "received": "Elapsed days: 5. Applicable limits (days): [7].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "All documents verified, including the receipt and damage photo.",
+          "received": "All documents verified, including the receipt and damage photo.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+          "vote": "B"
+        }
+      },
+      "N02": {
+        "finance": {
+          "input": {
+            "paid": 14000,
+            "credited": 0,
+            "reserved": 3500,
+            "requested": 12000
+          },
+          "received": "Available funds: 10500. Requested: 12000. Both are integer cents.",
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-05",
+            "limits": [
+              14
+            ]
+          },
+          "received": "Elapsed days: 4. Applicable limits (days): [14].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "Clear image of the crack received with the receipt.",
+          "received": "Clear image of the crack received with the receipt.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "clear",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+          "vote": "C"
+        }
+      },
+      "N03": {
+        "finance": {
+          "input": {
+            "paid": 12000,
+            "credited": 2000,
+            "reserved": 1800,
+            "requested": 7000
+          },
+          "received": "Available funds: 8200. Requested: 7000. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-08",
+            "limits": [
+              7
+            ]
+          },
+          "received": "Elapsed days: 7. Applicable limits (days): [7].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "The receipt is uploaded. We'll photograph the broken unit later.",
+          "received": "The receipt is uploaded. We'll photograph the broken unit later.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      },
+      "N04": {
+        "finance": {
+          "input": {
+            "paid": 39000,
+            "credited": 2000,
+            "reserved": 0,
+            "requested": 31000
+          },
+          "received": "Available funds: 37000. Requested: 31000. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-16",
+            "limits": [
+              14
+            ]
+          },
+          "received": "Elapsed days: 15. Applicable limits (days): [14].",
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Both the receipt and photo were received.",
+          "received": "Both the receipt and photo were received.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+          "vote": "C"
+        }
+      },
+      "N05": {
+        "finance": {
+          "input": {
+            "paid": 5000,
+            "credited": 250,
+            "reserved": 2300,
+            "requested": 2500
+          },
+          "received": "Available funds: 2450. Requested: 2500. Both are integer cents.",
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-07",
+            "limits": []
+          },
+          "received": "Elapsed days: 6. Applicable limits (days): [].",
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Nothing has been uploaded.",
+          "received": "Nothing has been uploaded.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: B finance | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      },
+      "N06": {
+        "finance": {
+          "input": {
+            "paid": 60000,
+            "credited": 10000,
+            "reserved": 13000,
+            "requested": 37000
+          },
+          "received": "Available funds: 37000. Requested: 37000. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-10",
+            "limits": [
+              14
+            ]
+          },
+          "received": "Elapsed days: 9. Applicable limits (days): [14].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "The receipt came in. Staff verified the uploaded damage picture.",
+          "received": "The receipt came in. Staff verified the uploaded damage picture.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+          "vote": "B"
+        }
+      },
+      "N07": {
+        "finance": {
+          "input": {
+            "paid": 16700,
+            "credited": 2000,
+            "reserved": 0,
+            "requested": 14000
+          },
+          "received": "Available funds: 14700. Requested: 14000. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-04",
+            "limits": [
+              14,
+              21
+            ]
+          },
+          "received": "Elapsed days: 3. Applicable limits (days): [14, 21].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "I have the damage photo, but no receipt.",
+          "received": "I have the damage photo, but no receipt.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      },
+      "N08": {
+        "finance": {
+          "input": {
+            "paid": 9000,
+            "credited": 0,
+            "reserved": 250,
+            "requested": 8500
+          },
+          "received": "Available funds: 8750. Requested: 8500. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-04",
+            "limits": [
+              7
+            ]
+          },
+          "received": "Elapsed days: 3. Applicable limits (days): [7].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "Receipt and an image of the shipping barcode only.",
+          "received": "Receipt and an image of the shipping barcode only.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      },
+      "N09": {
+        "finance": {
+          "input": {
+            "paid": 72000,
+            "credited": 58000,
+            "reserved": 1000,
+            "requested": 13500
+          },
+          "received": "Available funds: 13000. Requested: 13500. Both are integer cents.",
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-29",
+            "limits": [
+              30
+            ]
+          },
+          "received": "Elapsed days: 28. Applicable limits (days): [30].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "Everything was checked and approved: photo plus receipt.",
+          "received": "Everything was checked and approved: photo plus receipt.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "clear",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+          "vote": "C"
+        }
+      },
+      "N10": {
+        "finance": {
+          "input": {
+            "paid": 20900,
+            "credited": 0,
+            "reserved": 0,
+            "requested": 20900
+          },
+          "received": "Available funds: 20900. Requested: 20900. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-09",
+            "limits": []
+          },
+          "received": "Elapsed days: 8. Applicable limits (days): [].",
+          "vote": "B"
+        },
+        "proof": {
+          "input": "Photo of the dent and receipt attached.",
+          "received": "Photo of the dent and receipt attached.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: CLEAR",
+          "vote": "C"
+        }
+      },
+      "N11": {
+        "finance": {
+          "input": {
+            "paid": 3500,
+            "credited": 500,
+            "reserved": 100,
+            "requested": 2500
+          },
+          "received": "Available funds: 2900. Requested: 2500. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-03",
+            "limits": [
+              7
+            ]
+          },
+          "received": "Elapsed days: 2. Applicable limits (days): [7].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "The receipt was resent but is unreadable. The damage photo is clear.",
+          "received": "The receipt was resent but is unreadable. The damage photo is clear.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      },
+      "N12": {
+        "finance": {
+          "input": {
+            "paid": 78000,
+            "credited": 0,
+            "reserved": 20000,
+            "requested": 57500
+          },
+          "received": "Available funds: 58000. Requested: 57500. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-22",
+            "limits": [
+              21
+            ]
+          },
+          "received": "Elapsed days: 21. Applicable limits (days): [21].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "Receipt available, photo of cracked base attached.",
+          "received": "Receipt available, photo of cracked base attached.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+          "vote": "B"
+        }
+      },
+      "N13": {
+        "finance": {
+          "input": {
+            "paid": 5600,
+            "credited": 1300,
+            "reserved": 800,
+            "requested": 3600
+          },
+          "received": "Available funds: 3500. Requested: 3600. Both are integer cents.",
+          "vote": "B"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-05",
+            "limits": [
+              5
+            ]
+          },
+          "received": "Elapsed days: 4. Applicable limits (days): [5].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "I misplaced the receipt. There is a damage image.",
+          "received": "I misplaced the receipt. There is a damage image.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "blocked",
+            "terms": "clear",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: B finance | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      },
+      "N14": {
+        "finance": {
+          "input": {
+            "paid": 47000,
+            "credited": 11000,
+            "reserved": 1000,
+            "requested": 23000
+          },
+          "received": "Available funds: 35000. Requested: 23000. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-06-01",
+            "limits": [
+              30
+            ]
+          },
+          "received": "Elapsed days: 31. Applicable limits (days): [30].",
+          "vote": "B"
+        },
+        "proof": {
+          "input": "No evidence has been submitted.",
+          "received": "No evidence has been submitted.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "blocked",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: C policy | proof specialist proposes: D evidence",
+          "vote": "C"
+        }
+      },
+      "N15": {
+        "finance": {
+          "input": {
+            "paid": 2400,
+            "credited": 200,
+            "reserved": 0,
+            "requested": 2199
+          },
+          "received": "Available funds: 2200. Requested: 2199. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-04",
+            "limits": [
+              5
+            ]
+          },
+          "received": "Elapsed days: 3. Applicable limits (days): [5].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "I have sent both required documents and both were accepted.",
+          "received": "I have sent both required documents and both were accepted.",
+          "vote": "A"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "clear"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: CLEAR",
+          "vote": "B"
+        }
+      },
+      "N16": {
+        "finance": {
+          "input": {
+            "paid": 14400,
+            "credited": 800,
+            "reserved": 1200,
+            "requested": 12000
+          },
+          "received": "Available funds: 12400. Requested: 12000. Both are integer cents.",
+          "vote": "A"
+        },
+        "terms": {
+          "input": {
+            "delivered": "2026-05-01",
+            "filed": "2026-05-10",
+            "limits": [
+              10
+            ]
+          },
+          "received": "Elapsed days: 9. Applicable limits (days): [10].",
+          "vote": "A"
+        },
+        "proof": {
+          "input": "The missing receipt finally arrived. Still waiting for a damage photo.",
+          "received": "The missing receipt finally arrived. Still waiting for a damage photo.",
+          "vote": "B"
+        },
+        "lead": {
+          "input": {
+            "finance": "clear",
+            "terms": "clear",
+            "proof": "blocked"
+          },
+          "received": "finance specialist proposes: CLEAR | terms specialist proposes: CLEAR | proof specialist proposes: D evidence",
+          "vote": "B"
+        }
+      }
+    },
+    "before": {
+      "n": 16,
+      "correct": 4,
+      "false_clear": 0
+    },
+    "after": {
+      "n": 16,
+      "correct": 5,
+      "false_clear": 0
+    }
+  },
+  "run": {
+    "seconds": 57.04,
+    "decisions": 416,
+    "generations": 16,
+    "input_tokens": 54497
+  }
+}

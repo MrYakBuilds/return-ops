@@ -13,3 +13,7 @@ exports/
 .coverage
 users*.json
 *.private.json
+/bridge.json
+/retry.json
+/repair.json
+/team-run.json

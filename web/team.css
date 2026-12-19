@@ -1,0 +1,159 @@
+h1 {
+  font-size: clamp(31px, 4.8vw, 54px);
+}
+.intro p {
+  max-width: 800px;
+}
+#main {
+  padding-bottom: 32px;
+}
+h2,
+h3,
+button,
+p,
+blockquote,
+summary {
+  overflow-wrap: anywhere;
+}
+#main small {
+  font-family: Consolas, 'Microsoft YaHei', monospace;
+  letter-spacing: 0;
+}
+.lanes,
+.cols {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cols {
+  grid-template-columns: 1fr 1fr;
+}
+.lanes article,
+.cols article {
+  padding: 18px;
+}
+.lanes small {
+  display: block;
+  margin-bottom: 6px;
+}
+.lanes p {
+  min-height: 56px;
+}
+.lanes .tag {
+  display: inline-block;
+  margin-top: 12px;
+}
+.active {
+  box-shadow: inset 0 3px var(--link);
+}
+.outcome {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 16px;
+  margin: 16px 0;
+  color: var(--fg);
+}
+.outcome b {
+  font-size: 19px;
+}
+.rounds {
+  margin: 15px 0;
+}
+.rounds button {
+  border-radius: 6px;
+}
+.bad {
+  color: var(--red);
+}
+.good {
+  color: var(--green);
+}
+details {
+  margin: 12px 0;
+}
+summary {
+  cursor: pointer;
+  color: var(--link);
+}
+pre {
+  font-size: 13px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 10px;
+  background: var(--paper);
+}
+.choice {
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid var(--line);
+}
+.case-list {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 7px;
+  margin: 14px 0;
+}
+.case-list button {
+  padding: 7px 2px;
+  font-size: 14px;
+}
+.case-list button span {
+  display: block;
+  font-size: 12px;
+}
+.case-list button[aria-pressed='true'] span {
+  color: white;
+}
+.scene {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px;
+  background: white;
+  margin-top: 15px;
+}
+.result {
+  background: #e7eeff;
+  border-radius: 10px;
+  padding: 16px;
+}
+.result p {
+  color: var(--fg);
+}
+.intro small {
+  font-size: 13px;
+}
+.score {
+  font:
+    600 22px/1.5 Consolas,
+    monospace;
+}
+@media (max-width: 760px) {
+  .lanes,
+  .cols {
+    grid-template-columns: 1fr;
+  }
+  .lanes p {
+    min-height: 0;
+  }
+  nav {
+    gap: 12px;
+  }
+  .scene {
+    padding: 14px;
+  }
+  .case-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  h2 {
+    font-size: 19px;
+  }
+  .tiles strong {
+    font-size: 20px;
+  }
+  .intro p {
+    font-size: 14px;
+  }
+}

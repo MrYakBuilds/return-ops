@@ -1,0 +1,18 @@
+[
+  {
+    "case": "RT-102",
+    "role": "evidence",
+    "issue": "missing_proof",
+    "lesson": "The overlooked fact is that a photo is missing, which undermines the proof required for a valid review.",
+    "instruction": "Always verify that all required evidence, such as photos, is present before approving a review.",
+    "retry": "escalate"
+  },
+  {
+    "case": "RT-106",
+    "role": "terms",
+    "issue": "outside_window",
+    "lesson": "The overlooked fact is that the user's age (11) exceeds the allowed limit (7), triggering a flag for being outside the acceptable age window, which may lead to rejection of the request.",
+    "instruction": "Always verify that the user's age is within the allowed limit before approving the request to avoid flags for being outside the acceptable age window.",
+    "retry": "escalate"
+  }
+]

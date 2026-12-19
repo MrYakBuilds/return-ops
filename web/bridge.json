@@ -1,0 +1,809 @@
+[
+  {
+    "case": "RT-101",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 25900,
+          "credited": 4000,
+          "available": 21900,
+          "requested": 23500,
+          "currency": "CNY",
+          "shortfall": 1600,
+          "available_tool": "reserved_total"
+        },
+        "action": "escalate"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 2,
+          "allowed": 14,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 25900,
+        "credited": 4000,
+        "available": 21900,
+        "requested": 23500,
+        "currency": "CNY",
+        "shortfall": 1600,
+        "vote": "escalate"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H2",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "DAMAGE",
+            "start": "2026-07-01",
+            "end": null,
+            "days": 14,
+            "requires": [
+              "receipt",
+              "photo"
+            ],
+            "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+          }
+        ],
+        "days": 14,
+        "requires": [
+          "photo",
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 2,
+        "allowed": 14,
+        "status": "resolved",
+        "vote": "pass",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": true,
+        "vote": "pass"
+      },
+      "mode": "local-model",
+      "owner": "finance",
+      "issues": [
+        "over_balance"
+      ],
+      "queue": "exceptions"
+    }
+  },
+  {
+    "case": "RT-102",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 14900,
+          "credited": 0,
+          "available": 14900,
+          "requested": 14900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 4,
+          "allowed": 14,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [
+            "photo"
+          ],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 14900,
+        "credited": 0,
+        "available": 14900,
+        "requested": 14900,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H2",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "DAMAGE",
+            "start": "2026-07-01",
+            "end": null,
+            "days": 14,
+            "requires": [
+              "receipt",
+              "photo"
+            ],
+            "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+          }
+        ],
+        "days": 14,
+        "requires": [
+          "photo",
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 4,
+        "allowed": 14,
+        "status": "resolved",
+        "vote": "pass",
+        "expired": false
+      },
+      "proof": {
+        "missing": [
+          "photo"
+        ],
+        "defined": true,
+        "vote": "escalate"
+      },
+      "mode": "local-model",
+      "owner": "support",
+      "issues": [
+        "missing_proof"
+      ],
+      "queue": "exceptions"
+    }
+  },
+  {
+    "case": "RT-103",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 39900,
+          "credited": 0,
+          "available": 39900,
+          "requested": 32900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 13,
+          "allowed": 14,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 39900,
+        "credited": 0,
+        "available": 39900,
+        "requested": 32900,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H2",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "DAMAGE",
+            "start": "2026-07-01",
+            "end": null,
+            "days": 14,
+            "requires": [
+              "receipt",
+              "photo"
+            ],
+            "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+          }
+        ],
+        "days": 14,
+        "requires": [
+          "photo",
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 13,
+        "allowed": 14,
+        "status": "resolved",
+        "vote": "pass",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": true,
+        "vote": "pass"
+      },
+      "mode": "local-model",
+      "owner": "reviewer",
+      "issues": [],
+      "queue": "review"
+    }
+  },
+  {
+    "case": "RT-104",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 56200,
+          "credited": 0,
+          "available": 56200,
+          "requested": 45200,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 3,
+          "allowed": null,
+          "status": "conflict",
+          "available_tool": "rule_intervals"
+        },
+        "action": "escalate"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": false,
+          "available_tool": "evidence_flags"
+        },
+        "action": "escalate"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 56200,
+        "credited": 0,
+        "available": 56200,
+        "requested": 45200,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "conflict",
+        "citations": [
+          {
+            "ref": "CN-G1",
+            "market": "CN",
+            "category": "GEAR",
+            "reason": "DAMAGE",
+            "start": "2026-01-01",
+            "end": null,
+            "days": 7,
+            "requires": [
+              "receipt"
+            ],
+            "text": "配件破损凭收据。 Damage needs receipt."
+          },
+          {
+            "ref": "CN-G2",
+            "market": "CN",
+            "category": "GEAR",
+            "reason": "DAMAGE",
+            "start": "2026-06-01",
+            "end": null,
+            "days": 14,
+            "requires": [
+              "photo"
+            ],
+            "text": "配件破损需照片。 Damage needs photo."
+          }
+        ],
+        "days": null,
+        "requires": []
+      },
+      "partner": {
+        "age": 3,
+        "allowed": null,
+        "status": "conflict",
+        "vote": "escalate",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": false,
+        "vote": "escalate"
+      },
+      "mode": "local-model",
+      "owner": "policy",
+      "issues": [
+        "policy_conflict"
+      ],
+      "queue": "exceptions"
+    }
+  },
+  {
+    "case": "RT-105",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 9990,
+          "credited": 0,
+          "available": 9990,
+          "requested": 9990,
+          "currency": "EUR",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 3,
+          "allowed": null,
+          "status": "missing",
+          "available_tool": "rule_intervals"
+        },
+        "action": "inspect"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 3,
+          "allowed": null,
+          "status": "missing",
+          "inspected": "rule_intervals",
+          "observation": []
+        },
+        "action": "escalate"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": false,
+          "available_tool": "evidence_flags"
+        },
+        "action": "escalate"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 9990,
+        "credited": 0,
+        "available": 9990,
+        "requested": 9990,
+        "currency": "EUR",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "missing",
+        "citations": [],
+        "days": null,
+        "requires": []
+      },
+      "partner": {
+        "age": 3,
+        "allowed": null,
+        "status": "missing",
+        "inspected": "rule_intervals",
+        "vote": "escalate",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": false,
+        "vote": "escalate"
+      },
+      "mode": "local-model",
+      "owner": "policy",
+      "issues": [
+        "policy_missing"
+      ],
+      "queue": "exceptions"
+    }
+  },
+  {
+    "case": "RT-106",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 15900,
+          "credited": 0,
+          "available": 15900,
+          "requested": 15900,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 11,
+          "allowed": 7,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 15900,
+        "credited": 0,
+        "available": 15900,
+        "requested": 15900,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H1",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "DAMAGE",
+            "start": "2026-01-01",
+            "end": "2026-07-01",
+            "days": 7,
+            "requires": [
+              "receipt",
+              "photo"
+            ],
+            "text": "破损退货需凭证和照片，签收后七天内申请。 Damage needs receipt and photo within 7 days."
+          }
+        ],
+        "days": 7,
+        "requires": [
+          "photo",
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 11,
+        "allowed": 7,
+        "status": "resolved",
+        "vote": "escalate",
+        "expired": true
+      },
+      "proof": {
+        "missing": [],
+        "defined": true,
+        "vote": "pass"
+      },
+      "mode": "local-model",
+      "owner": "policy",
+      "issues": [
+        "outside_window"
+      ],
+      "queue": "exceptions"
+    }
+  },
+  {
+    "case": "RT-107",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 12000,
+          "credited": 0,
+          "available": 12000,
+          "requested": 7600,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 2,
+          "allowed": 14,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 12000,
+        "credited": 0,
+        "available": 12000,
+        "requested": 7600,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H2",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "DAMAGE",
+            "start": "2026-07-01",
+            "end": null,
+            "days": 14,
+            "requires": [
+              "receipt",
+              "photo"
+            ],
+            "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+          }
+        ],
+        "days": 14,
+        "requires": [
+          "photo",
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 2,
+        "allowed": 14,
+        "status": "resolved",
+        "vote": "pass",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": true,
+        "vote": "pass"
+      },
+      "mode": "local-model",
+      "owner": "reviewer",
+      "issues": [],
+      "queue": "review"
+    }
+  },
+  {
+    "case": "RT-108",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 12000,
+          "credited": 0,
+          "available": 12000,
+          "requested": 6800,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 3,
+          "allowed": 14,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 12000,
+        "credited": 0,
+        "available": 12000,
+        "requested": 6800,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H2",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "DAMAGE",
+            "start": "2026-07-01",
+            "end": null,
+            "days": 14,
+            "requires": [
+              "receipt",
+              "photo"
+            ],
+            "text": "破损退货需凭证和照片，签收后十四天内申请。 Damage needs receipt and photo within 14 days."
+          }
+        ],
+        "days": 14,
+        "requires": [
+          "photo",
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 3,
+        "allowed": 14,
+        "status": "resolved",
+        "vote": "pass",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": true,
+        "vote": "pass"
+      },
+      "mode": "local-model",
+      "owner": "reviewer",
+      "issues": [],
+      "queue": "review"
+    }
+  },
+  {
+    "case": "RT-109",
+    "calls": [
+      {
+        "role": "balance",
+        "input": {
+          "paid": 9800,
+          "credited": 0,
+          "available": 9800,
+          "requested": 9800,
+          "currency": "CNY",
+          "shortfall": 0,
+          "available_tool": "reserved_total"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "terms",
+        "input": {
+          "age": 2,
+          "allowed": 7,
+          "status": "resolved",
+          "available_tool": "rule_intervals"
+        },
+        "action": "pass"
+      },
+      {
+        "role": "evidence",
+        "input": {
+          "missing": [],
+          "defined": true,
+          "available_tool": "evidence_flags"
+        },
+        "action": "pass"
+      }
+    ],
+    "report": {
+      "finance": {
+        "paid": 9800,
+        "credited": 0,
+        "available": 9800,
+        "requested": 9800,
+        "currency": "CNY",
+        "shortfall": 0,
+        "vote": "pass"
+      },
+      "policy": {
+        "status": "resolved",
+        "citations": [
+          {
+            "ref": "CN-H3",
+            "market": "CN",
+            "category": "HOME",
+            "reason": "CHANGE",
+            "start": "2026-01-01",
+            "end": null,
+            "days": 7,
+            "requires": [
+              "receipt"
+            ],
+            "text": "变更申请需凭证，签收后七天内提交。 Change needs receipt within 7 days."
+          }
+        ],
+        "days": 7,
+        "requires": [
+          "receipt"
+        ]
+      },
+      "partner": {
+        "age": 2,
+        "allowed": 7,
+        "status": "resolved",
+        "vote": "pass",
+        "expired": false
+      },
+      "proof": {
+        "missing": [],
+        "defined": true,
+        "vote": "pass"
+      },
+      "mode": "local-model",
+      "owner": "reviewer",
+      "issues": [],
+      "queue": "review"
+    }
+  }
+]
