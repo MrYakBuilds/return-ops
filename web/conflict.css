@@ -1,0 +1,146 @@
+#lab h1 {
+  word-break: normal;
+  text-wrap: balance;
+  letter-spacing: -1px;
+}
+#lab .triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0;
+}
+#lab .triptych div {
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: white;
+}
+#lab .triptych strong {
+  display: block;
+  font-size: 32px;
+  font-variant-numeric: tabular-nums;
+}
+#lab .triptych .target {
+  background: #173e42;
+  color: white;
+}
+#lab .target small {
+  color: #bdeae0;
+}
+#lab .versions {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 9px;
+  margin: 18px 0;
+}
+#lab .versions button {
+  padding: 12px 6px;
+  text-align: center;
+}
+#lab .versions b {
+  display: block;
+  font-variant-numeric: tabular-nums;
+  font-size: 19px;
+}
+#lab .versions span {
+  display: block;
+  font-size: 12px;
+}
+#lab .versions .cold {
+  border-style: dashed;
+}
+#lab .versions button:not([aria-pressed='true']):not(.cold) {
+  background: #e0f1ec;
+  border-color: #bedbd1;
+  color: #105445;
+}
+#lab .signal {
+  padding: 18px;
+  background: #e6f3ee;
+  color: #134e44;
+  border-radius: 12px;
+  margin: 12px 0;
+}
+#lab .signal.warn {
+  background: #fff0db;
+  color: #7c4107;
+}
+#lab .stats {
+  justify-content: space-around;
+  margin: 16px 0;
+}
+#lab .report {
+  font-variant-numeric: tabular-nums;
+}
+#lab .card + .card {
+  margin-top: 14px;
+}
+#lab .picks label {
+  min-width: 0;
+}
+#lab .picks select,
+#lab .picks input {
+  max-width: 100%;
+  min-width: 0;
+}
+#lab .sub {
+  font-size: 14px;
+}
+#lab summary {
+  font-size: 16px;
+}
+#lab .compare > .card {
+  margin: 0;
+}
+#lab .report th:first-child,
+#lab .report td:first-child {
+  width: 34%;
+}
+#lab .report td {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 580px) {
+  #lab .triptych {
+    gap: 5px;
+  }
+  #lab .triptych div {
+    padding: 10px 6px;
+    text-align: center;
+  }
+  #lab .triptych strong {
+    font-size: 21px;
+  }
+  #lab .triptych small,
+  #lab .triptych span {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  #lab .versions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  #lab .versions button {
+    padding: 7px;
+  }
+  #lab .versions span {
+    font-size: 11px;
+  }
+  #lab .versions b {
+    display: inline;
+    padding-left: 8px;
+    font-size: 14px;
+  }
+  #lab h1 {
+    font-size: 29px;
+  }
+  #lab nav button {
+    font-size: 13px;
+  }
+  #lab .stats {
+    gap: 12px;
+  }
+}
+
+#lab .together {
+  display: inline-block;
+}

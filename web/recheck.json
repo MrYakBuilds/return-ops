@@ -1,0 +1,2458 @@
+{
+  "rows": [
+    {
+      "group": "same",
+      "zone": "Europe/London",
+      "day": "2024-08-13",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          60
+        ],
+        [
+          "2024a",
+          60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 60
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Shanghai",
+      "day": "2023-05-02",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          480
+        ],
+        [
+          "2025b",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 480
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Tokyo",
+      "day": "2025-05-06",
+      "want": "2023c",
+      "cards": [
+        [
+          "2022g",
+          540
+        ],
+        [
+          "2023c",
+          540
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 540
+    },
+    {
+      "group": "late",
+      "zone": "America/Scoresbysund",
+      "day": "2025-08-18",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022g",
+          0
+        ],
+        [
+          "2025b",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "late",
+      "zone": "America/Mexico_City",
+      "day": "2024-06-06",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022g",
+          -360
+        ],
+        [
+          "2025b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "different",
+      "zone": "America/Scoresbysund",
+      "day": "2024-11-08",
+      "want": "2023d",
+      "cards": [
+        [
+          "2022a",
+          -60
+        ],
+        [
+          "2025b",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "different",
+      "zone": "America/Nuuk",
+      "day": "2025-06-23",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022g",
+          -120
+        ],
+        [
+          "2023c",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Shanghai",
+      "day": "2024-10-10",
+      "want": "2025a",
+      "cards": [
+        [
+          "2023b",
+          480
+        ],
+        [
+          "2025a",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 480
+    },
+    {
+      "group": "same",
+      "zone": "America/Nuuk",
+      "day": "2024-12-22",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023c",
+          -120
+        ],
+        [
+          "2025a",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Gaza",
+      "day": "2023-01-01",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          120
+        ],
+        [
+          "2023d",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Gaza",
+      "day": "2025-09-21",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2024b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "early",
+      "zone": "America/Ojinaga",
+      "day": "2023-12-17",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          -360
+        ],
+        [
+          "2024b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "late",
+      "zone": "America/Nuuk",
+      "day": "2025-06-17",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022g",
+          -120
+        ],
+        [
+          "2025b",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "late",
+      "zone": "America/Asuncion",
+      "day": "2025-04-17",
+      "want": "2024a",
+      "cards": [
+        [
+          "2022a",
+          -240
+        ],
+        [
+          "2024a",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": -240
+    },
+    {
+      "group": "early",
+      "zone": "America/Scoresbysund",
+      "day": "2025-08-19",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          0
+        ],
+        [
+          "2024a",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 0
+    },
+    {
+      "group": "different",
+      "zone": "America/Mexico_City",
+      "day": "2025-04-13",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          -300
+        ],
+        [
+          "2023b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Almaty",
+      "day": "2023-12-20",
+      "want": "2023b",
+      "cards": [
+        [
+          "2023a",
+          360
+        ],
+        [
+          "2024a",
+          360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Tokyo",
+      "day": "2025-08-25",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023b",
+          540
+        ],
+        [
+          "2025b",
+          540
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 540
+    },
+    {
+      "group": "late",
+      "zone": "Africa/Cairo",
+      "day": "2023-11-26",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023b",
+          120
+        ],
+        [
+          "2025b",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "same",
+      "zone": "Europe/London",
+      "day": "2024-07-27",
+      "want": "2024a",
+      "cards": [
+        [
+          "2022a",
+          60
+        ],
+        [
+          "2025a",
+          60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 60
+    },
+    {
+      "group": "early",
+      "zone": "America/Mexico_City",
+      "day": "2024-03-14",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          -360
+        ],
+        [
+          "2025b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Beirut",
+      "day": "2023-08-05",
+      "want": "2025a",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2025a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 180
+    },
+    {
+      "group": "early",
+      "zone": "America/New_York",
+      "day": "2024-09-09",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          -240
+        ],
+        [
+          "2023d",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -240
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Beirut",
+      "day": "2024-05-11",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022a",
+          180
+        ],
+        [
+          "2023d",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Damascus",
+      "day": "2023-03-24",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2025b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "late",
+      "zone": "America/Mexico_City",
+      "day": "2024-12-06",
+      "want": "2023d",
+      "cards": [
+        [
+          "2022a",
+          -360
+        ],
+        [
+          "2023d",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Damascus",
+      "day": "2025-06-13",
+      "want": "2023b",
+      "cards": [
+        [
+          "2023a",
+          180
+        ],
+        [
+          "2024b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "America/Ojinaga",
+      "day": "2025-05-01",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          -360
+        ],
+        [
+          "2023c",
+          -300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -300
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2024-03-06",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          360
+        ],
+        [
+          "2025b",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Gaza",
+      "day": "2023-09-26",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          180
+        ],
+        [
+          "2025b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "same",
+      "zone": "America/Santiago",
+      "day": "2023-10-06",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022a",
+          -180
+        ],
+        [
+          "2023d",
+          -180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -180
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Beirut",
+      "day": "2023-12-02",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2025a",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "late",
+      "zone": "America/New_York",
+      "day": "2025-12-06",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023c",
+          -300
+        ],
+        [
+          "2025b",
+          -300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -300
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Shanghai",
+      "day": "2024-11-10",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          480
+        ],
+        [
+          "2024a",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 480
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2025-04-28",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023c",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 300
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Gaza",
+      "day": "2025-06-30",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          180
+        ],
+        [
+          "2024a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "late",
+      "zone": "America/New_York",
+      "day": "2025-09-25",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022a",
+          -240
+        ],
+        [
+          "2025b",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -240
+    },
+    {
+      "group": "early",
+      "zone": "America/Nuuk",
+      "day": "2024-11-28",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          -120
+        ],
+        [
+          "2023c",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "early",
+      "zone": "America/Nuuk",
+      "day": "2025-12-21",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          -120
+        ],
+        [
+          "2024a",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "different",
+      "zone": "America/Scoresbysund",
+      "day": "2025-02-22",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023b",
+          -60
+        ],
+        [
+          "2025a",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Almaty",
+      "day": "2023-04-13",
+      "want": "2023b",
+      "cards": [
+        [
+          "2023b",
+          360
+        ],
+        [
+          "2025a",
+          360
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "same",
+      "zone": "America/Los_Angeles",
+      "day": "2025-06-11",
+      "want": "2024b",
+      "cards": [
+        [
+          "2023a",
+          -420
+        ],
+        [
+          "2025b",
+          -420
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -420
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Shanghai",
+      "day": "2023-08-08",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023b",
+          480
+        ],
+        [
+          "2025b",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 480
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Amman",
+      "day": "2023-10-19",
+      "want": "2023d",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2023d",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "late",
+      "zone": "America/Scoresbysund",
+      "day": "2024-11-20",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023a",
+          -60
+        ],
+        [
+          "2024a",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": -120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Damascus",
+      "day": "2025-02-14",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2024a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "late",
+      "zone": "Africa/Cairo",
+      "day": "2024-03-24",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022g",
+          120
+        ],
+        [
+          "2025b",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Beirut",
+      "day": "2025-05-10",
+      "want": "2023c",
+      "cards": [
+        [
+          "2023b",
+          180
+        ],
+        [
+          "2024a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Damascus",
+      "day": "2025-01-13",
+      "want": "2024a",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2025a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2025-02-02",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022a",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Tokyo",
+      "day": "2023-04-17",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023c",
+          540
+        ],
+        [
+          "2024b",
+          540
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 540
+    },
+    {
+      "group": "different",
+      "zone": "Africa/Cairo",
+      "day": "2023-08-17",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          120
+        ],
+        [
+          "2025b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "same",
+      "zone": "America/Ojinaga",
+      "day": "2023-08-14",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023b",
+          -300
+        ],
+        [
+          "2025a",
+          -300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -300
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Shanghai",
+      "day": "2025-03-19",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023a",
+          480
+        ],
+        [
+          "2024b",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 480
+    },
+    {
+      "group": "late",
+      "zone": "Africa/Cairo",
+      "day": "2023-10-05",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023a",
+          180
+        ],
+        [
+          "2025b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "America/Nuuk",
+      "day": "2024-04-05",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022g",
+          -120
+        ],
+        [
+          "2025b",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "early",
+      "zone": "America/New_York",
+      "day": "2023-09-08",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          -240
+        ],
+        [
+          "2023b",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -240
+    },
+    {
+      "group": "same",
+      "zone": "America/Mexico_City",
+      "day": "2023-02-21",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023d",
+          -360
+        ],
+        [
+          "2024b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Tehran",
+      "day": "2023-01-31",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023b",
+          210
+        ],
+        [
+          "2025b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Almaty",
+      "day": "2023-12-19",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023b",
+          360
+        ],
+        [
+          "2024a",
+          360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 360
+    },
+    {
+      "group": "different",
+      "zone": "America/Nuuk",
+      "day": "2024-04-16",
+      "want": "2023c",
+      "cards": [
+        [
+          "2022g",
+          -120
+        ],
+        [
+          "2024b",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "early",
+      "zone": "Africa/Cairo",
+      "day": "2024-11-02",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          120
+        ],
+        [
+          "2023d",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "different",
+      "zone": "America/Scoresbysund",
+      "day": "2024-08-14",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023b",
+          0
+        ],
+        [
+          "2025b",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "same",
+      "zone": "America/Ojinaga",
+      "day": "2024-10-09",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          -300
+        ],
+        [
+          "2024a",
+          -300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -300
+    },
+    {
+      "group": "late",
+      "zone": "Europe/London",
+      "day": "2025-03-13",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          0
+        ],
+        [
+          "2023b",
+          0
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 0
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Almaty",
+      "day": "2024-07-13",
+      "want": "2025a",
+      "cards": [
+        [
+          "2023a",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 300
+    },
+    {
+      "group": "same",
+      "zone": "America/Asuncion",
+      "day": "2024-02-01",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022g",
+          -180
+        ],
+        [
+          "2023d",
+          -180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -180
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Shanghai",
+      "day": "2024-03-31",
+      "want": "2024b",
+      "cards": [
+        [
+          "2022g",
+          480
+        ],
+        [
+          "2025b",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 480
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Damascus",
+      "day": "2024-12-21",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2025a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "late",
+      "zone": "America/Mexico_City",
+      "day": "2023-04-07",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023c",
+          -360
+        ],
+        [
+          "2025b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "late",
+      "zone": "Africa/Cairo",
+      "day": "2025-04-15",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2025b",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Gaza",
+      "day": "2023-07-12",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2024a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Tehran",
+      "day": "2023-05-14",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022a",
+          270
+        ],
+        [
+          "2023c",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2025-02-03",
+      "want": "2024b",
+      "cards": [
+        [
+          "2022a",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 300
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2024-05-09",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023c",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Gaza",
+      "day": "2023-11-24",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023a",
+          120
+        ],
+        [
+          "2024b",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Tehran",
+      "day": "2024-04-12",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022a",
+          270
+        ],
+        [
+          "2025b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Tehran",
+      "day": "2023-09-03",
+      "want": "2024a",
+      "cards": [
+        [
+          "2022a",
+          270
+        ],
+        [
+          "2024b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2024-08-02",
+      "want": "2024a",
+      "cards": [
+        [
+          "2022g",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 300
+    },
+    {
+      "group": "early",
+      "zone": "America/Santiago",
+      "day": "2024-07-02",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023d",
+          -240
+        ],
+        [
+          "2025b",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -240
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Tehran",
+      "day": "2025-02-28",
+      "want": "2023d",
+      "cards": [
+        [
+          "2022a",
+          210
+        ],
+        [
+          "2024a",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Gaza",
+      "day": "2023-04-21",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2023d",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Beirut",
+      "day": "2023-02-28",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023d",
+          120
+        ],
+        [
+          "2025a",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "same",
+      "zone": "Africa/Cairo",
+      "day": "2025-11-12",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022g",
+          120
+        ],
+        [
+          "2023b",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "same",
+      "zone": "America/New_York",
+      "day": "2023-07-10",
+      "want": "2024b",
+      "cards": [
+        [
+          "2023a",
+          -240
+        ],
+        [
+          "2025a",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -240
+    },
+    {
+      "group": "different",
+      "zone": "America/Mexico_City",
+      "day": "2023-07-16",
+      "want": "2023d",
+      "cards": [
+        [
+          "2022a",
+          -300
+        ],
+        [
+          "2024a",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "early",
+      "zone": "America/Scoresbysund",
+      "day": "2023-05-24",
+      "want": "2023d",
+      "cards": [
+        [
+          "2023d",
+          0
+        ],
+        [
+          "2025a",
+          0
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 0
+    },
+    {
+      "group": "late",
+      "zone": "America/Mexico_City",
+      "day": "2024-05-17",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022a",
+          -300
+        ],
+        [
+          "2025b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "early",
+      "zone": "America/Nuuk",
+      "day": "2023-08-10",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          -120
+        ],
+        [
+          "2025b",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2025-10-07",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          360
+        ],
+        [
+          "2024a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "early",
+      "zone": "America/Nuuk",
+      "day": "2025-02-04",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          -120
+        ],
+        [
+          "2025a",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "different",
+      "zone": "Africa/Cairo",
+      "day": "2025-05-19",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          120
+        ],
+        [
+          "2025a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Almaty",
+      "day": "2024-09-17",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023b",
+          360
+        ],
+        [
+          "2025a",
+          300
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 300
+    },
+    {
+      "group": "same",
+      "zone": "America/Scoresbysund",
+      "day": "2024-01-30",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022g",
+          -60
+        ],
+        [
+          "2025a",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "different",
+      "zone": "America/Mexico_City",
+      "day": "2023-06-27",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022a",
+          -300
+        ],
+        [
+          "2024a",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "same",
+      "zone": "America/Scoresbysund",
+      "day": "2023-01-27",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023a",
+          -60
+        ],
+        [
+          "2025b",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "late",
+      "zone": "America/Mexico_City",
+      "day": "2025-11-24",
+      "want": "2025a",
+      "cards": [
+        [
+          "2023c",
+          -360
+        ],
+        [
+          "2025a",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": -360
+    },
+    {
+      "group": "different",
+      "zone": "America/Mexico_City",
+      "day": "2024-04-10",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022a",
+          -300
+        ],
+        [
+          "2023b",
+          -360
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Almaty",
+      "day": "2025-01-03",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          360
+        ],
+        [
+          "2023d",
+          360
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 360
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Tehran",
+      "day": "2023-07-18",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023b",
+          210
+        ],
+        [
+          "2025b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "different",
+      "zone": "America/Nuuk",
+      "day": "2025-06-29",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          -120
+        ],
+        [
+          "2024a",
+          -60
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -60
+    },
+    {
+      "group": "early",
+      "zone": "America/New_York",
+      "day": "2025-05-02",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          -240
+        ],
+        [
+          "2024b",
+          -240
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -240
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Tehran",
+      "day": "2024-12-02",
+      "want": "2025b",
+      "cards": [
+        [
+          "2022a",
+          210
+        ],
+        [
+          "2025b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Tehran",
+      "day": "2025-05-07",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          210
+        ],
+        [
+          "2024b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Beirut",
+      "day": "2023-12-14",
+      "want": "2024b",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2024b",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Amman",
+      "day": "2024-03-22",
+      "want": "2023b",
+      "cards": [
+        [
+          "2022a",
+          180
+        ],
+        [
+          "2025a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Amman",
+      "day": "2023-11-03",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2023c",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Shanghai",
+      "day": "2024-10-25",
+      "want": "2024b",
+      "cards": [
+        [
+          "2022a",
+          480
+        ],
+        [
+          "2024b",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 480
+    },
+    {
+      "group": "early",
+      "zone": "Africa/Cairo",
+      "day": "2024-01-13",
+      "want": "2023b",
+      "cards": [
+        [
+          "2023b",
+          120
+        ],
+        [
+          "2025a",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Damascus",
+      "day": "2024-08-03",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2025b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "late",
+      "zone": "Asia/Damascus",
+      "day": "2024-06-12",
+      "want": "2024b",
+      "cards": [
+        [
+          "2022g",
+          180
+        ],
+        [
+          "2024b",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "different",
+      "zone": "Asia/Amman",
+      "day": "2024-01-28",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          120
+        ],
+        [
+          "2024a",
+          180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 180
+    },
+    {
+      "group": "late",
+      "zone": "Europe/London",
+      "day": "2024-03-13",
+      "want": "2024a",
+      "cards": [
+        [
+          "2023a",
+          0
+        ],
+        [
+          "2024a",
+          0
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "A",
+      "answer": 0
+    },
+    {
+      "group": "early",
+      "zone": "America/Ojinaga",
+      "day": "2023-06-22",
+      "want": "2022a",
+      "cards": [
+        [
+          "2022a",
+          -360
+        ],
+        [
+          "2025b",
+          -300
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": -360
+    },
+    {
+      "group": "same",
+      "zone": "America/Asuncion",
+      "day": "2023-11-26",
+      "want": "2024b",
+      "cards": [
+        [
+          "2022g",
+          -180
+        ],
+        [
+          "2025a",
+          -180
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -180
+    },
+    {
+      "group": "different",
+      "zone": "America/Nuuk",
+      "day": "2024-12-21",
+      "want": "2023c",
+      "cards": [
+        [
+          "2022a",
+          -180
+        ],
+        [
+          "2025b",
+          -120
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -120
+    },
+    {
+      "group": "late",
+      "zone": "America/Los_Angeles",
+      "day": "2023-03-08",
+      "want": "2025b",
+      "cards": [
+        [
+          "2023b",
+          -480
+        ],
+        [
+          "2025b",
+          -480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": -480
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Gaza",
+      "day": "2023-11-10",
+      "want": "2022g",
+      "cards": [
+        [
+          "2022g",
+          120
+        ],
+        [
+          "2025a",
+          120
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 120
+    },
+    {
+      "group": "early",
+      "zone": "Asia/Tehran",
+      "day": "2023-03-07",
+      "want": "2023a",
+      "cards": [
+        [
+          "2023a",
+          210
+        ],
+        [
+          "2025b",
+          210
+        ]
+      ],
+      "raw": "C",
+      "compact": "A",
+      "flip": "C",
+      "answer": 210
+    },
+    {
+      "group": "same",
+      "zone": "Asia/Shanghai",
+      "day": "2023-10-10",
+      "want": "2023a",
+      "cards": [
+        [
+          "2022a",
+          480
+        ],
+        [
+          "2023b",
+          480
+        ]
+      ],
+      "raw": "C",
+      "compact": "C",
+      "flip": "C",
+      "answer": 480
+    }
+  ],
+  "scores": {
+    "raw": {
+      "n": 120,
+      "right": 120,
+      "valid": 120,
+      "reads": 120,
+      "abstain": 0
+    },
+    "compact": {
+      "n": 120,
+      "right": 120,
+      "valid": 120,
+      "reads": 90,
+      "abstain": 0
+    },
+    "flip": {
+      "n": 120,
+      "right": 120,
+      "valid": 120,
+      "reads": 110,
+      "abstain": 0
+    },
+    "guard": {
+      "n": 120,
+      "right": 120,
+      "valid": 120,
+      "reads": 90,
+      "abstain": 0
+    },
+    "exact": {
+      "n": 120,
+      "right": 120,
+      "valid": 120,
+      "reads": 60,
+      "abstain": 0
+    },
+    "cert": {
+      "n": 120,
+      "right": 120,
+      "valid": 120,
+      "reads": 1,
+      "abstain": 0
+    },
+    "offline": {
+      "n": 120,
+      "right": 119,
+      "valid": 119,
+      "reads": 1,
+      "abstain": 1
+    }
+  },
+  "gpu": "Tesla T4",
+  "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "calls": 360
+}

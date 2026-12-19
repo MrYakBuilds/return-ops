@@ -1,0 +1,290 @@
+{
+  "latest": {
+    "slots": 18,
+    "hits": 158920,
+    "total": 197280,
+    "exceptions": 14447,
+    "protected": 0,
+    "keep": {
+      "Asia/Beirut": [
+        0
+      ],
+      "Asia/Almaty": [
+        1
+      ],
+      "America/Asuncion": [
+        1
+      ],
+      "Africa/Cairo": [
+        1
+      ],
+      "America/Mexico_City": [
+        1
+      ],
+      "Asia/Amman": [
+        1
+      ],
+      "Asia/Damascus": [
+        1
+      ],
+      "Asia/Gaza": [
+        3
+      ],
+      "America/Nuuk": [
+        2
+      ],
+      "America/Ojinaga": [
+        1
+      ],
+      "America/Scoresbysund": [
+        1
+      ],
+      "America/Santiago": [
+        0
+      ],
+      "Asia/Tehran": [
+        1
+      ],
+      "America/New_York": [
+        0
+      ],
+      "Asia/Shanghai": [
+        0
+      ],
+      "Europe/London": [
+        0
+      ],
+      "Asia/Tokyo": [
+        0
+      ],
+      "America/Los_Angeles": [
+        0
+      ]
+    }
+  },
+  "fifo": {
+    "slots": 30,
+    "hits": 193992,
+    "total": 197280,
+    "exceptions": 14447,
+    "protected": 13512,
+    "keep": {
+      "Asia/Beirut": [
+        0,
+        1
+      ],
+      "Asia/Almaty": [
+        0,
+        1
+      ],
+      "America/Asuncion": [
+        0,
+        1
+      ],
+      "Africa/Cairo": [
+        0,
+        1
+      ],
+      "America/Mexico_City": [
+        0,
+        1
+      ],
+      "Asia/Amman": [
+        0,
+        1
+      ],
+      "Asia/Damascus": [
+        0,
+        1
+      ],
+      "Asia/Gaza": [
+        2,
+        3
+      ],
+      "America/Nuuk": [
+        1,
+        2
+      ],
+      "America/Ojinaga": [
+        0,
+        1
+      ],
+      "America/Scoresbysund": [
+        0,
+        1
+      ],
+      "America/Santiago": [
+        0
+      ],
+      "Asia/Tehran": [
+        0,
+        1
+      ],
+      "America/New_York": [
+        0
+      ],
+      "Asia/Shanghai": [
+        0
+      ],
+      "Europe/London": [
+        0
+      ],
+      "Asia/Tokyo": [
+        0
+      ],
+      "America/Los_Angeles": [
+        0
+      ]
+    }
+  },
+  "coverage": {
+    "slots": 30,
+    "hits": 193992,
+    "total": 197280,
+    "exceptions": 14447,
+    "protected": 13512,
+    "keep": {
+      "Asia/Beirut": [
+        0,
+        1
+      ],
+      "Asia/Almaty": [
+        0,
+        1
+      ],
+      "America/Asuncion": [
+        0,
+        1
+      ],
+      "Africa/Cairo": [
+        0,
+        1
+      ],
+      "America/Mexico_City": [
+        0,
+        1
+      ],
+      "Asia/Amman": [
+        0,
+        1
+      ],
+      "Asia/Damascus": [
+        0,
+        1
+      ],
+      "Asia/Gaza": [
+        2,
+        3
+      ],
+      "America/Nuuk": [
+        1,
+        2
+      ],
+      "America/Ojinaga": [
+        0,
+        1
+      ],
+      "America/Scoresbysund": [
+        0,
+        1
+      ],
+      "America/Santiago": [
+        0
+      ],
+      "Asia/Tehran": [
+        0,
+        1
+      ],
+      "America/New_York": [
+        0
+      ],
+      "Asia/Shanghai": [
+        0
+      ],
+      "Europe/London": [
+        0
+      ],
+      "Asia/Tokyo": [
+        0
+      ],
+      "America/Los_Angeles": [
+        0
+      ]
+    }
+  },
+  "exception": {
+    "slots": 30,
+    "hits": 190704,
+    "total": 197280,
+    "exceptions": 14447,
+    "protected": 13901,
+    "keep": {
+      "Asia/Beirut": [
+        0,
+        1
+      ],
+      "Asia/Almaty": [
+        0,
+        1
+      ],
+      "America/Asuncion": [
+        0,
+        1
+      ],
+      "Africa/Cairo": [
+        0,
+        1
+      ],
+      "America/Mexico_City": [
+        0,
+        1
+      ],
+      "Asia/Amman": [
+        0,
+        1
+      ],
+      "Asia/Damascus": [
+        0,
+        1
+      ],
+      "Asia/Gaza": [
+        1,
+        3
+      ],
+      "America/Nuuk": [
+        0,
+        2
+      ],
+      "America/Ojinaga": [
+        0,
+        1
+      ],
+      "America/Scoresbysund": [
+        0,
+        1
+      ],
+      "America/Santiago": [
+        0
+      ],
+      "Asia/Tehran": [
+        0,
+        1
+      ],
+      "America/New_York": [
+        0
+      ],
+      "Asia/Shanghai": [
+        0
+      ],
+      "Europe/London": [
+        0
+      ],
+      "Asia/Tokyo": [
+        0
+      ],
+      "America/Los_Angeles": [
+        0
+      ]
+    }
+  }
+}

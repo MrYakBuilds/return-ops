@@ -178,7 +178,7 @@ function render() {
      '',
    )}</div><p class="note">${t('这是额外的延迟压力测试。固定初版，把更新可用时间往后推，统计第 5 日到末日的行程。TLC 按月发布，逐日回放不代表实时接入。', 'Stress test from day five onward. Initial model fixed, update availability shifted later. TLC publishes monthly. This replay has no live feed.')}</p></div>
  <p>${t('日期分版保存的是区域预测参数。Qwen 的权重没有更新。本实验只预测已记录的收费标记，无法判断单笔收费是否合规。', 'Versions store zone forecasts. Qwen weights remain frozen. The experiment predicts recorded flags and cannot assess individual fare compliance.')}</p>
- <footer><a href="https://github.com/MrYakBuilds/return-ops/blob/main/study/MEMORY.md">${t('方法、论文与代码', 'Methods and papers')} ↗</a><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">NYC TLC ↗</a><a href="./memory.json">JSON ↗</a><a href="./inquiry.html">${t('上次实验', 'Prior study')}</a></footer>`
+ <footer><a href="https://github.com/MrYakBuilds/return-ops/blob/main/study/MEMORY.md">${t('方法、论文与代码', 'Methods and papers')} ↗</a><a href="https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page">NYC TLC ↗</a><a href="./memory.json">JSON ↗</a><a href="./inquiry.html">${t('上次实验', 'Prior study')}</a><a href="./conflict.html">${t("下一步 · 选择性遗忘","Next · Selective forgetting")} ↗</a></footer>`
   $('#when').oninput = (e) => {
     idx = Number(e.target.value)
     update()

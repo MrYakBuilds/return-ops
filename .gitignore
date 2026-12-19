@@ -22,3 +22,6 @@ users*.json
 /transfer.json
 /memory.json
 /counts.json
+/conflict.json
+/recheck.json
+/retention.json

@@ -1,5 +1,9 @@
 # Return Ops
 
+[**选择性遗忘与知识冲突 / Selective forgetting**](https://mryakbuilds.github.io/fieldnotes-ai/returns/conflict.html) · [数据、代码和论文](study/CONFLICT.md)
+
+两条记忆都指向下午三点，指定版本却是两点。我用 10 个 IANA 历史版本和 18 个时区核对了 197,280 个正午换算结果。在 120 个新测试项上，Qwen3-4B 精简提示查档 90 次，交换记忆顺序后查档 110 次。页面可以切换保留策略、断开档案和交换卡片。规则来自公开历史版本，问题是按版本差异构造的测试。
+
 [**长期记忆与持续学习 / Real data replay**](https://mryakbuilds.github.io/fieldnotes-ai/returns/memory.html) · [数据来源、实验结果与论文](study/MEMORY.md)
 
 旧策略在什么情况下会失效？我把售后规则版本管理的问题带到纽约市 TLC 的公开数据上，用 16,652,146 条行程记录回放两次收费变化。系统监测预测偏差，用次日数据验证候选模型，保留旧版供历史查询。Qwen 发起的两次复核与数值检测一致，但有一次把偏差方向说反了。交互页保留了原文。
@@ -65,6 +69,6 @@ flowchart LR
 
 ## Evidence and boundaries
 
-- 50 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
+- 56 tests cover input validation, transaction rollback, effective dates, model failure, permissions, concurrent decisions, evidence, a loopback HTTP round trip, coordinator safeguards and integrity checks on recorded model runs. CI uses saved traces and injected responses. The separate GPU study used real inference.
 - Local Python 3.12 benchmark on Windows, one process, five fictional rules, SQLite WAL. Importing 2,000 orders and 2,000 claims took 91.40 ms once. Median reconciliation was 28.43 ms over 10 runs. Median rule-mode case processing including storage was 22.67 ms across 100 cases, p95 29.92 ms. Run `uv run python -m ops.benchmark --size 2000`. These measurements exclude network and inference.
 - **Deployment target** is a single-host internal pilot. The desk does not send money, verify image contents, reconcile a live payment processor or use a shared identity provider. Production needs a merchant-specific policy review, external reconciliation, operational controls and representative load tests. See [operating limits](RUNBOOK.md#operating-limits).
