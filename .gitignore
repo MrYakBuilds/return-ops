@@ -29,3 +29,5 @@ users*.json
 /examples-local.json
 /shopping_queries_dataset_*.parquet
 /pilot.json
+/profiles.json
+/weekly.json

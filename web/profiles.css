@@ -1,0 +1,174 @@
+#lab .intro p {
+  max-width: 820px;
+}
+.controller {
+  border-radius: 20px;
+  padding: 22px 24px;
+  background: #123b3b;
+  color: #ecf8f4;
+}
+.controller p,
+.controller small {
+  color: #c3ddd7;
+}
+.controller label {
+  display: grid;
+  gap: 5px;
+}
+.controller select {
+  background: #245050;
+  color: #fff;
+  border-color: #57807c;
+  min-width: 0;
+  width: 100%;
+}
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+#week {
+  width: 100%;
+  accent-color: #7aead0;
+  padding: 0;
+}
+.axis,
+.legend,
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  justify-content: space-between;
+  align-items: center;
+}
+.axis {
+  color: #bddbd5;
+  font-size: 12px;
+}
+.axis strong {
+  font-size: 17px;
+  color: white;
+}
+.strip {
+  display: flex;
+  gap: 2px;
+  margin: 16px 0 10px;
+  height: 39px;
+}
+.strip button {
+  flex: 1;
+  border: none;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  border-radius: 2px;
+  background: var(--tone);
+  position: relative;
+}
+.strip button[aria-current='true'] {
+  outline: 2px solid white;
+  outline-offset: 2px;
+  z-index: 2;
+}
+.strip button[data-switch='1']::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  background: white;
+}
+.f0 {
+  --tone: #8fe2ce;
+}
+.f1 {
+  --tone: #ffc876;
+}
+.f2 {
+  --tone: #98b8ff;
+}
+.legend span::before {
+  background: var(--tone);
+  border-radius: 3px;
+}
+.bar {
+  margin: 22px 0 10px;
+}
+.bar h2 {
+  margin: 0;
+}
+#lab td,
+#lab th {
+  padding: 11px;
+}
+.selected {
+  background: #e0f4ed;
+  color: #084f43;
+  font-weight: 700;
+}
+.hot {
+  color: #a03712;
+  font-weight: bold;
+}
+#lab .card {
+  margin-top: 14px;
+}
+.card h3 {
+  margin: 0 0 10px;
+}
+#lab .actions {
+  margin-top: 14px;
+}
+#lab .actions button:first-child {
+  background: #143f3c;
+  color: white;
+}
+.insight {
+  border-left: 4px solid var(--green);
+  padding-left: 13px;
+}
+footer {
+  flex-wrap: wrap;
+}
+@media (max-width: 590px) {
+  .controller {
+    padding: 16px;
+  }
+  .controls {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .controls label:first-child {
+    grid-column: span 2;
+  }
+  .controller select,
+  .controller label {
+    font-size: 14px;
+  }
+  .strip {
+    gap: 1px;
+  }
+  .legend {
+    font-size: 12px;
+  }
+  #lab td,
+  #lab th {
+    padding: 9px 6px;
+  }
+  #lab .intro h1 {
+    word-break: normal;
+  }
+  #lab .card {
+    padding: 12px;
+  }
+  .bar h2 {
+    font-size: 19px;
+  }
+  header {
+    gap: 6px;
+  }
+  header a:not(.brand) {
+    font-size: 12px;
+  }
+}
